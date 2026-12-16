@@ -10,14 +10,14 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-17T05:00+09:00",
-    "tempC": 4.5,
-    "rain1hMm": 1,
-    "humidity": 99,
-    "windMs": 2.4,
-    "windDeg": 291,
-    "pty": 1,
-    "ptyText": "비",
+    "time": "2026-12-17T06:00+09:00",
+    "tempC": 4,
+    "rain1hMm": 0,
+    "humidity": 94,
+    "windMs": 2.7,
+    "windDeg": 283,
+    "pty": 0,
+    "ptyText": "없음",
     "stale": false
    },
    "sky": {
@@ -45,7 +45,16 @@
     "tempC": 4,
     "stale": false
    },
-   "air": null
+   "air": {
+    "time": "2026-12-17T06:00+09:00",
+    "pm10": 8,
+    "pm10Station": "검단",
+    "pm10Grade": 1,
+    "pm25": 5,
+    "pm25Station": "검단",
+    "pm25Grade": 1,
+    "stale": false
+   }
   },
   {
    "id": "middle",
@@ -55,14 +64,14 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-17T05:00+09:00",
-    "tempC": 4.5,
-    "rain1hMm": 1,
-    "humidity": 99,
-    "windMs": 2.4,
-    "windDeg": 291,
-    "pty": 1,
-    "ptyText": "비",
+    "time": "2026-12-17T06:00+09:00",
+    "tempC": 4,
+    "rain1hMm": 0,
+    "humidity": 94,
+    "windMs": 2.7,
+    "windDeg": 283,
+    "pty": 0,
+    "ptyText": "없음",
     "stale": false
    },
    "sky": {
@@ -90,7 +99,16 @@
     "tempC": 4,
     "stale": false
    },
-   "air": null
+   "air": {
+    "time": "2026-12-17T06:00+09:00",
+    "pm10": 5,
+    "pm10Station": "연희",
+    "pm10Grade": 1,
+    "pm25": 5,
+    "pm25Station": "연희",
+    "pm25Grade": 1,
+    "stale": false
+   }
   },
   {
    "id": "south",
@@ -100,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-17T05:00+09:00",
-    "tempC": 5.4,
-    "rain1hMm": 1.5,
-    "humidity": 100,
-    "windMs": 0.5,
-    "windDeg": 37,
+    "time": "2026-12-17T06:00+09:00",
+    "tempC": 3.9,
+    "rain1hMm": 0.5,
+    "humidity": 98,
+    "windMs": 1.7,
+    "windDeg": 36,
     "pty": 1,
     "ptyText": "비",
     "stale": false
@@ -135,14 +153,17 @@
     "tempC": 5,
     "stale": false
    },
-   "air": null
+   "air": {
+    "time": "2026-12-17T06:00+09:00",
+    "pm10": 6,
+    "pm10Station": "서창",
+    "pm10Grade": 1,
+    "pm25": 8,
+    "pm25Station": "서창",
+    "pm25Grade": 1,
+    "stale": false
+   }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "air",
-   "msg": "에어코리아: HTTP 403 SERVICE_KEY_IS_NOT_REGISTERED_ERROR / 등록되지 않은 서비스키 / 30"
-  }
- ]
+ "errors": []
 }
