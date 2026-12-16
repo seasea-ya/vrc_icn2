@@ -1,7 +1,6 @@
 {
  "v": 1,
- "source": "기상청 단기예보 조회서비스, 기상청 지상(종관, ASOS) 시간자료, 한국환경공단 에어코리아",
- "station": null,
+ "source": "기상청 단기예보 조회서비스, 한국환경공단 에어코리아",
  "zones": [
   {
    "id": "north",
@@ -144,11 +143,6 @@
    "zone": "*",
    "part": "air",
    "msg": "에어코리아: HTTP 403 SERVICE_KEY_IS_NOT_REGISTERED_ERROR / 등록되지 않은 서비스키 / 30"
-  },
-  {
-   "zone": "*",
-   "part": "station",
-   "msg": "ASOS 시간자료: 99 전날 자료까지 제공됩니다. 날짜 범위를 확인해주세요."
   }
  ]
 }
