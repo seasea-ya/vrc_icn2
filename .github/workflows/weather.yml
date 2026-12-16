@@ -2,7 +2,8 @@ name: 지상구간 날씨 갱신
 
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    # 정각 부근은 GitHub 예약 실행이 몰려 밀리거나 빠지기 쉬워서 7분 어긋나게 둔다
+    - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch:
 
 permissions:
