@@ -77,7 +77,9 @@ async function getText(url) {
       return t;
     } catch (e) {
       last = e; if (e.final) break;
-      console.log(`  ${op} 실패 ${((Date.now() - t0) / 1000).toFixed(1)}초 ${e.name === "TimeoutError" ? "시간 초과" : e.message.slice(0, 80)}`);
+      const cause = e.cause?.code || e.cause?.message || "";
+      if (cause) e.message = `${e.message} (${cause})`;
+      console.log(`  ${op} 실패 ${((Date.now() - t0) / 1000).toFixed(1)}초 ${e.name === "TimeoutError" ? "시간 초과" : e.message.slice(0, 120)}`);
       await new Promise((r) => setTimeout(r, 1500));
     }
   }
