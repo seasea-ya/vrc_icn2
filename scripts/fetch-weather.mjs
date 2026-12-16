@@ -61,10 +61,13 @@ function vilageBases() {
 
 async function getText(url) {
   let last;
+  const op = url.match(/\/(\w+)\?/)?.[1] || "weather.json"; // 기록에는 오퍼레이션 이름만 남긴다(키가 든 주소는 남기지 않음)
   for (let i = 0; i < 2; i++) {
+    const t0 = Date.now();
     try {
-      const r = await fetch(url, { signal: AbortSignal.timeout(20000) });
+      const r = await fetch(url, { signal: AbortSignal.timeout(12000) });
       const t = await r.text();
+      console.log(`  ${op} ${r.status} ${((Date.now() - t0) / 1000).toFixed(1)}초 ${t.length}B`);
       if (!r.ok) {
         const why = [...t.matchAll(/"?(errMsg|returnAuthMsg|returnReasonCode)"?\s*[:>]\s*"?([^"<,}]+)/g)].map((m) => m[2].trim()).join(" / ");
         const e = new Error(`HTTP ${r.status} ${why || t.slice(0, 120).replace(/\s+/g, " ")}`);
@@ -72,7 +75,11 @@ async function getText(url) {
         throw e;
       }
       return t;
-    } catch (e) { last = e; if (e.final) break; await new Promise((r) => setTimeout(r, 1500)); }
+    } catch (e) {
+      last = e; if (e.final) break;
+      console.log(`  ${op} 실패 ${((Date.now() - t0) / 1000).toFixed(1)}초 ${e.name === "TimeoutError" ? "시간 초과" : e.message.slice(0, 80)}`);
+      await new Promise((r) => setTimeout(r, 1500));
+    }
   }
   throw new Error(last?.name === "TimeoutError" ? "응답 시간 초과" : last?.message || String(last));
 }
@@ -188,17 +195,19 @@ let prev = null;
 if (PAGES_URL) { try { prev = JSON.parse(await getText(PAGES_URL)); } catch { /* 첫 배포 전에는 없다 */ } }
 
 const errors = []; let fresh = 0;
+// 자료원마다 동시에 요청해 한쪽이 느려도 전체가 길어지지 않게 한다
+const grids = ZONES.map((z) => { const mid = [(z.ends[0][0] + z.ends[1][0]) / 2, (z.ends[0][1] + z.ends[1][1]) / 2]; return { mid, g: toGrid(mid[0], mid[1]) }; });
+const [airR, asosR, ...zoneR] = await Promise.allSettled([airAll(), asos(), ...ZONES.map((z, i) => zoneWeather(z, grids[i].g))]);
 let air = null;
-try { air = await airAll(); } catch (e) { errors.push({ zone: "*", part: "air", msg: "에어코리아: " + e.message }); }
+if (airR.status === "fulfilled") air = airR.value; else errors.push({ zone: "*", part: "air", msg: "에어코리아: " + airR.reason.message });
 let station = null;
-try { station = { ...(await asos()), stale: false }; fresh++; }
-catch (e) { errors.push({ zone: "*", part: "station", msg: "ASOS 시간자료: " + e.message }); if (prev?.station) station = { ...prev.station, stale: true }; }
+if (asosR.status === "fulfilled") { station = { ...asosR.value, stale: false }; fresh++; }
+else { errors.push({ zone: "*", part: "station", msg: "ASOS 시간자료: " + asosR.reason.message }); if (prev?.station) station = { ...prev.station, stale: true }; }
 
 const zones = [];
-for (const z of ZONES) {
-  const mid = [(z.ends[0][0] + z.ends[1][0]) / 2, (z.ends[0][1] + z.ends[1][1]) / 2];
-  const g = toGrid(mid[0], mid[1]);
-  const { out, errs } = await zoneWeather(z, g);
+for (const [i, z] of ZONES.entries()) {
+  const { mid, g } = grids[i];
+  const { out, errs } = zoneR[i].value;
   for (const [part, msg] of errs) errors.push({ zone: z.id, part, msg });
   if (air) { try { out.air = zoneAir(z, air); } catch (e) { errors.push({ zone: z.id, part: "air", msg: e.message }); } }
   const old = prev?.zones?.find((x) => x.id === z.id);
