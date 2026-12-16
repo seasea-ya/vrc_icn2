@@ -1,5 +1,5 @@
 // 인천 2호선 지상구간 날씨 수집 → site/weather.json (GitHub Pages 배포용), data/weather.json (변경 기록용)
-// 자료: 기상청 단기예보 조회서비스(초단기실황·초단기예보·단기예보), 기상청 지상(ASOS) 시간자료, 에어코리아 대기오염정보(시도별 실시간)
+// 자료: 기상청 단기예보 조회서비스(초단기실황·초단기예보·단기예보), 에어코리아 대기오염정보(시도별 실시간)
 import { mkdir, writeFile } from "node:fs/promises";
 
 const RAW_KEY = (process.env.DATA_GO_KR_KEY || "").trim();
@@ -173,25 +173,7 @@ function zoneAir(z, all) {
   };
 }
 
-// 기상청 지상(종관, ASOS) 시간자료 — 인천 관측소(112)의 운량·적설·시정 실측
-async function asos() {
-  let lastErr;
-  for (let h = 1; h <= 3; h++) {
-    const d = KST(Date.now() - h * 3600e3); const day = ymd(d), hh = p2(d.getUTCHours());
-    const u = `https://apis.data.go.kr/1360000/AsosHourlyInfoService/getWthrDataList?serviceKey=${KEY}&pageNo=1&numOfRows=10&dataType=JSON&dataCd=ASOS&dateCd=HR&startDt=${day}&startHh=${hh}&endDt=${day}&endHh=${hh}&stnIds=112`;
-    try {
-      const items = parseGov(await getText(u)); const it = items[items.length - 1];
-      if (!it) { lastErr = new Error("자료 없음"); continue; }
-      return {
-        station: "인천(112)", time: String(it.tm).replace(" ", "T") + "+09:00",
-        cloudTotal: num(it.dc10Tca), cloudLowMid: num(it.dc10LmcsCa), cloudForm: it.clfmAbbrCd || null,
-        snowDepthCm: num(it.dsnw), snow3hCm: num(it.hr3Fhsc), visibilityM: num(it.vs) == null ? null : num(it.vs) * 10,
-        tempC: num(it.ta), rain1hMm: num(it.rn), humidity: num(it.hm),
-      };
-    } catch (e) { lastErr = e; if (e.code !== "03") break; }
-  }
-  throw lastErr;
-}
+// 참고: 기상청 지상(종관, ASOS) 시간자료 조회서비스는 "전날 자료까지 제공"(응답 코드 99)이라 실시간 운량에 쓰지 않는다.
 
 let prev = null;
 if (PAGES_URL) { try { prev = JSON.parse(await getText(PAGES_URL)); } catch { /* 첫 배포 전에는 없다 */ } }
@@ -199,12 +181,9 @@ if (PAGES_URL) { try { prev = JSON.parse(await getText(PAGES_URL)); } catch { /*
 const errors = []; let fresh = 0;
 // 자료원마다 동시에 요청해 한쪽이 느려도 전체가 길어지지 않게 한다
 const grids = ZONES.map((z) => { const mid = [(z.ends[0][0] + z.ends[1][0]) / 2, (z.ends[0][1] + z.ends[1][1]) / 2]; return { mid, g: toGrid(mid[0], mid[1]) }; });
-const [airR, asosR, ...zoneR] = await Promise.allSettled([airAll(), asos(), ...ZONES.map((z, i) => zoneWeather(z, grids[i].g))]);
+const [airR, ...zoneR] = await Promise.allSettled([airAll(), ...ZONES.map((z, i) => zoneWeather(z, grids[i].g))]);
 let air = null;
 if (airR.status === "fulfilled") air = airR.value; else errors.push({ zone: "*", part: "air", msg: "에어코리아: " + airR.reason.message });
-let station = null;
-if (asosR.status === "fulfilled") { station = { ...asosR.value, stale: false }; fresh++; }
-else { errors.push({ zone: "*", part: "station", msg: "ASOS 시간자료: " + asosR.reason.message }); if (prev?.station) station = { ...prev.station, stale: true }; }
 
 const zones = [];
 for (const [i, z] of ZONES.entries()) {
@@ -221,11 +200,18 @@ for (const [i, z] of ZONES.entries()) {
   zones.push({ id: z.id, name: z.name, lat: +mid[0].toFixed(5), lon: +mid[1].toFixed(5), nx: g.nx, ny: g.ny, ...out });
 }
 
-if (!fresh) { console.error("모든 자료 수집 실패 — 배포하지 않습니다."); for (const e of errors) console.error(`[${e.zone}/${e.part}] ${e.msg}`); process.exit(1); }
+if (!fresh) {
+  console.error("모든 자료 수집 실패 — 이번 회차는 배포하지 않고 직전 배포본을 그대로 둡니다.");
+  for (const e of errors) console.error(`[${e.zone}/${e.part}] ${e.msg}`);
+  // 일시적인 접속 장애로 매번 실패 알림이 가지 않게, 직전 배포본이 3시간 안쪽이면 실패로 표시하지 않는다
+  const ageH = prev?.fetchedUnix ? (Date.now() / 1000 - prev.fetchedUnix) / 3600 : Infinity;
+  if (ageH < 3 && process.env.GITHUB_OUTPUT) { await writeFile(process.env.GITHUB_OUTPUT, "skip=true\n", { flag: "a" }); process.exit(0); }
+  process.exit(1);
+}
 
 const now = KST();
 const fetchedAt = `${now.getUTCFullYear()}-${p2(now.getUTCMonth() + 1)}-${p2(now.getUTCDate())}T${p2(now.getUTCHours())}:${p2(now.getUTCMinutes())}:${p2(now.getUTCSeconds())}+09:00`;
-const body = { v: 1, source: "기상청 단기예보 조회서비스, 기상청 지상(종관, ASOS) 시간자료, 한국환경공단 에어코리아", station, zones, errors };
+const body = { v: 1, source: "기상청 단기예보 조회서비스, 한국환경공단 에어코리아", zones, errors };
 await mkdir("site", { recursive: true }); await mkdir("data", { recursive: true });
 await writeFile("site/weather.json", JSON.stringify({ fetchedAt, fetchedUnix: Math.floor(Date.now() / 1000), ...body }));
 await writeFile("data/weather.json", JSON.stringify(body, null, 1) + "\n"); // 수집 시각을 빼서 값이 바뀔 때만 커밋되게
@@ -236,7 +222,6 @@ const lines = ["| 구간 | 격자 | 실황 시각 | 기온 | 1시간 강수 | �
 for (const z of zones) {
   lines.push(`| ${z.name} | ${z.nx},${z.ny} | ${z.obs?.time?.slice(11, 16) ?? "-"}${z.obs?.stale ? " (이전)" : ""} | ${f(z.obs?.tempC, "℃")} | ${f(z.obs?.rain1hMm, "mm")} | ${z.obs?.ptyText ?? "-"} | ${z.sky?.skyText ?? "-"} | ${z.forecast?.snowText ?? "-"} | ${f(z.air?.pm10)} (${z.air?.pm10Station ?? "-"}) | ${f(z.air?.pm25)} (${z.air?.pm25Station ?? "-"}) |`);
 }
-lines.push("", station ? `인천 관측소 ${station.time?.slice(11, 16) ?? "-"}${station.stale ? " (이전)" : ""}: 전운량 ${f(station.cloudTotal, "/10")}, 중하층운량 ${f(station.cloudLowMid, "/10")}, 적설 ${f(station.snowDepthCm, "cm")}, 시정 ${f(station.visibilityM, "m")}` : "인천 관측소: -");
 if (errors.length) { lines.push("", "**오류**"); for (const e of errors) lines.push(`- [${e.zone}/${e.part}] ${e.msg}`); }
 console.log(lines.join("\n"));
 if (process.env.GITHUB_STEP_SUMMARY) await writeFile(process.env.GITHUB_STEP_SUMMARY, `### 지상구간 날씨 ${fetchedAt}\n\n` + lines.join("\n") + "\n", { flag: "a" });
