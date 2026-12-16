@@ -3,6 +3,7 @@ name: 지상구간 날씨 갱신
 on:
   schedule:
     # 정각 부근은 GitHub 예약 실행이 몰려 밀리거나 빠지기 쉬워서 7분 어긋나게 둔다
+    # (이 저장소에서는 예약 실행이 한 번도 오지 않아 아래 next 작업이 실제로 10분마다 다시 부른다)
     - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch:
 
@@ -11,14 +12,13 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: weather
-  cancel-in-progress: false
-
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    concurrency:
+      group: weather-update
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -52,3 +52,38 @@ jobs:
       - id: deploy
         if: steps.fetch.outputs.skip != 'true'
         uses: actions/deploy-pages@v5
+
+  # 다음 10분 자리(매시 7·17·27…분)까지 기다렸다가 이 워크플로를 다시 실행한다.
+  # 저장소 기본 토큰으로 부르는 workflow_dispatch는 새 실행을 만들 수 있어서 따로 토큰이 필요 없다.
+  # 멈추려면 Actions 화면에서 지금 돌고 있는 실행을 취소한다.
+  next:
+    needs: update
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      actions: write
+    steps:
+      - name: 다음 자리까지 기다렸다가 다시 실행
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+          REF: ${{ github.ref_name }}
+        run: |
+          now=$(date +%s)
+          t=$(( now / 600 * 600 + 420 ))
+          while [ $(( t - now )) -lt 120 ]; do t=$(( t + 600 )); done
+          wait=$(( t - 30 - now ))
+          echo "다음 실행 $(TZ=Asia/Seoul date -d @$t '+%H:%M') KST, ${wait}초 기다림"
+          sleep "$wait"
+          # 수동 실행 등으로 이어달리기가 둘로 갈라졌으면 나중에 생긴 쪽만 남긴다
+          mine=$(gh api "repos/$REPO/actions/runs/$RUN_ID" --jq .created_at)
+          later=$(gh api "repos/$REPO/actions/workflows/weather.yml/runs?per_page=20" \
+            --jq "[.workflow_runs[] | select(.id != $RUN_ID and .status != \"completed\" and .created_at > \"$mine\")] | length")
+          if [ "$later" != "0" ]; then
+            echo "나중에 시작된 실행이 이어받으므로 여기서 멈춤"
+            exit 0
+          fi
+          gh workflow run weather.yml --repo "$REPO" --ref "$REF"
+          echo "다음 실행 요청함"
