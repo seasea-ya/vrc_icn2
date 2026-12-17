@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-17T21:00+09:00",
-    "tempC": 5.8,
+    "time": "2026-12-17T22:00+09:00",
+    "tempC": 5.3,
     "rain1hMm": 0,
-    "humidity": 69,
-    "windMs": 3.2,
-    "windDeg": 275,
+    "humidity": 68,
+    "windMs": 2.7,
+    "windDeg": 274,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-17T21:00+09:00",
+    "time": "2026-12-17T22:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -42,7 +42,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 3,
-    "tempC": 4,
+    "tempC": 3,
     "stale": false
    },
    "air": {
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-17T21:00+09:00",
-    "tempC": 5.8,
+    "time": "2026-12-17T22:00+09:00",
+    "tempC": 5.3,
     "rain1hMm": 0,
-    "humidity": 69,
-    "windMs": 3.2,
-    "windDeg": 275,
+    "humidity": 68,
+    "windMs": 2.7,
+    "windDeg": 274,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-17T21:00+09:00",
+    "time": "2026-12-17T22:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-17T21:00+09:00",
-    "tempC": 5.9,
+    "time": "2026-12-17T22:00+09:00",
+    "tempC": 6,
     "rain1hMm": 0,
-    "humidity": 71,
-    "windMs": 1.8,
-    "windDeg": 342,
+    "humidity": 68,
+    "windMs": 2.1,
+    "windDeg": 5,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-17T21:00+09:00",
+    "time": "2026-12-17T22:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -165,11 +165,5 @@
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
