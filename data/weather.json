@@ -21,7 +21,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-18T02:00+09:00",
+    "time": "2026-12-18T03:00+09:00",
     "sky": 3,
     "skyText": "구름많음",
     "lightning": 0,
@@ -53,7 +53,7 @@
     "pm25": 38,
     "pm25Station": "검단",
     "pm25Grade": 3,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -75,7 +75,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-18T02:00+09:00",
+    "time": "2026-12-18T03:00+09:00",
     "sky": 3,
     "skyText": "구름많음",
     "lightning": 0,
@@ -107,7 +107,7 @@
     "pm25": 39,
     "pm25Station": "연희",
     "pm25Grade": 3,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -129,7 +129,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-18T02:00+09:00",
+    "time": "2026-12-18T03:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
@@ -161,16 +161,11 @@
     "pm25": 46,
     "pm25Station": "서창",
     "pm25Grade": 3,
-    "stale": true
+    "stale": false
    }
   }
  ],
  "errors": [
-  {
-   "zone": "*",
-   "part": "air",
-   "msg": "에어코리아: fetch failed (UND_ERR_SOCKET)"
-  },
   {
    "zone": "*",
    "part": "daily",
