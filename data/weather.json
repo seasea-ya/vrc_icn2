@@ -21,7 +21,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-17T11:00+09:00",
+    "time": "2026-12-17T12:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
@@ -53,7 +53,7 @@
     "pm25": 14,
     "pm25Station": "검단",
     "pm25Grade": 1,
-    "stale": false
+    "stale": true
    }
   },
   {
@@ -75,7 +75,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-17T11:00+09:00",
+    "time": "2026-12-17T12:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
@@ -107,7 +107,7 @@
     "pm25": 9,
     "pm25Station": "연희",
     "pm25Grade": 1,
-    "stale": false
+    "stale": true
    }
   },
   {
@@ -129,7 +129,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-17T11:00+09:00",
+    "time": "2026-12-17T12:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
@@ -161,9 +161,15 @@
     "pm25": 13,
     "pm25Station": "서창",
     "pm25Grade": 1,
-    "stale": false
+    "stale": true
    }
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "zone": "*",
+   "part": "air",
+   "msg": "에어코리아: 응답 시간 초과"
+  }
+ ]
 }
