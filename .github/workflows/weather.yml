@@ -21,7 +21,7 @@ jobs:
       cancel-in-progress: false
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -49,8 +49,16 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: site
+      # 막 올린 묶음을 배포 쪽이 아직 못 찾는 경우("No artifacts named github-pages")가 가끔 있어
+      # 처음 실패하면 잠시 기다렸다가 한 번 더 배포한다
       - id: deploy
         if: steps.fetch.outputs.skip != 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.fetch.outputs.skip != 'true' && steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: deploy2
+        if: steps.fetch.outputs.skip != 'true' && steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
 
   # 다음 10분 자리(매시 7·17·27…분)까지 기다렸다가 이 워크플로를 다시 실행한다.
