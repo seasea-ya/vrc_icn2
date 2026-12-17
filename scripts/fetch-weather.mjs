@@ -133,7 +133,7 @@ function range(t) {
   if (n.length === 1) return { min: n[0], max: n[0], text: s };
   return { min: null, max: null, text: s };
 }
-// 같은 예보 시각끼리 묶어, 지금 시각 이후 가장 이른 묶음
+// 같은 예보 시각끼리 모아, 지금 시각 이후 가장 이른 시각의 값들
 function earliestSlot(items, fromKey) {
   const slots = {};
   for (const it of items) { const k = it.fcstDate + it.fcstTime; (slots[k] ||= {})[it.category] = it.fcstValue; }
