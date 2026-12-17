@@ -10,11 +10,11 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-18T00:00+09:00",
-    "tempC": 5.8,
+    "time": "2026-12-18T01:00+09:00",
+    "tempC": 5.7,
     "rain1hMm": 0,
-    "humidity": 61,
-    "windMs": 3.6,
+    "humidity": 62,
+    "windMs": 3.4,
     "windDeg": 253,
     "pty": 0,
     "ptyText": "없음",
@@ -64,11 +64,11 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-18T00:00+09:00",
-    "tempC": 5.8,
+    "time": "2026-12-18T01:00+09:00",
+    "tempC": 5.7,
     "rain1hMm": 0,
-    "humidity": 61,
-    "windMs": 3.6,
+    "humidity": 62,
+    "windMs": 3.4,
     "windDeg": 253,
     "pty": 0,
     "ptyText": "없음",
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-18T00:00+09:00",
-    "tempC": 5.8,
+    "time": "2026-12-18T01:00+09:00",
+    "tempC": 5.9,
     "rain1hMm": 0,
     "humidity": 61,
-    "windMs": 1.7,
-    "windDeg": 10,
+    "windMs": 1.6,
+    "windDeg": 11,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -169,7 +169,7 @@
   {
    "zone": "*",
    "part": "daily",
-   "msg": "대기질 예보통보: 응답 시간 초과"
+   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
   }
  ]
 }
