@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-18T08:00+09:00",
-    "tempC": -0.3,
+    "time": "2026-12-18T09:00+09:00",
+    "tempC": 0.4,
     "rain1hMm": 0,
-    "humidity": 69,
-    "windMs": 2.2,
-    "windDeg": 315,
+    "humidity": 51,
+    "windMs": 2.6,
+    "windDeg": 302,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-18T08:00+09:00",
-    "tempC": -0.3,
+    "time": "2026-12-18T09:00+09:00",
+    "tempC": 0.4,
     "rain1hMm": 0,
-    "humidity": 69,
-    "windMs": 2.2,
-    "windDeg": 315,
+    "humidity": 51,
+    "windMs": 2.6,
+    "windDeg": 302,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -118,11 +118,11 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-18T08:00+09:00",
-    "tempC": 0.6,
+    "time": "2026-12-18T09:00+09:00",
+    "tempC": 0.8,
     "rain1hMm": 0,
-    "humidity": 53,
-    "windMs": 3.3,
+    "humidity": 56,
+    "windMs": 2,
     "windDeg": 51,
     "pty": 0,
     "ptyText": "없음",
@@ -165,5 +165,11 @@
    }
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "zone": "*",
+   "part": "daily",
+   "msg": "대기질 예보통보: 응답 시간 초과"
+  }
+ ]
 }
