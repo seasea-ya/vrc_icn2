@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-18T15:00+09:00",
-    "tempC": 1.1,
+    "time": "2026-12-18T16:00+09:00",
+    "tempC": 1.5,
     "rain1hMm": 0,
-    "humidity": 47,
-    "windMs": 1.8,
-    "windDeg": 299,
+    "humidity": 44,
+    "windMs": 2,
+    "windDeg": 323,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,61 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-18T15:00+09:00",
-    "snowMinCm": 0,
-    "snowMaxCm": 0,
-    "snowText": "적설없음",
-    "rainMinMm": 0,
-    "rainMaxMm": 0,
-    "rainText": "강수없음",
-    "pop": 0,
-    "pty": 0,
-    "ptyText": "없음",
-    "sky": 1,
-    "tempC": 3,
-    "stale": false
-   },
-   "air": {
-    "time": "2026-12-18T15:00+09:00",
-    "pm10": 31,
-    "pm10Station": "검단",
-    "pm10Grade": 2,
-    "pm25": 17,
-    "pm25Station": "검단",
-    "pm25Grade": 2,
-    "stale": false
-   }
-  },
-  {
-   "id": "middle",
-   "name": "검암~검바위",
-   "lat": 37.565,
-   "lon": 126.67654,
-   "nx": 55,
-   "ny": 127,
-   "obs": {
-    "time": "2026-12-18T15:00+09:00",
-    "tempC": 1.1,
-    "rain1hMm": 0,
-    "humidity": 47,
-    "windMs": 1.8,
-    "windDeg": 299,
-    "pty": 0,
-    "ptyText": "없음",
-    "stale": false
-   },
-   "sky": {
     "time": "2026-12-18T16:00+09:00",
-    "sky": 3,
-    "skyText": "구름많음",
-    "lightning": 0,
-    "rainMinMm": 0,
-    "rainMaxMm": 0,
-    "rainText": "강수없음",
-    "stale": false
-   },
-   "forecast": {
-    "time": "2026-12-18T15:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -100,10 +46,64 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-18T15:00+09:00",
+    "time": "2026-12-18T16:00+09:00",
     "pm10": 31,
-    "pm10Station": "연희",
+    "pm10Station": "검단",
     "pm10Grade": 2,
+    "pm25": 18,
+    "pm25Station": "검단",
+    "pm25Grade": 2,
+    "stale": false
+   }
+  },
+  {
+   "id": "middle",
+   "name": "검암~검바위",
+   "lat": 37.565,
+   "lon": 126.67654,
+   "nx": 55,
+   "ny": 127,
+   "obs": {
+    "time": "2026-12-18T16:00+09:00",
+    "tempC": 1.5,
+    "rain1hMm": 0,
+    "humidity": 44,
+    "windMs": 2,
+    "windDeg": 323,
+    "pty": 0,
+    "ptyText": "없음",
+    "stale": false
+   },
+   "sky": {
+    "time": "2026-12-18T16:00+09:00",
+    "sky": 3,
+    "skyText": "구름많음",
+    "lightning": 0,
+    "rainMinMm": 0,
+    "rainMaxMm": 0,
+    "rainText": "강수없음",
+    "stale": false
+   },
+   "forecast": {
+    "time": "2026-12-18T16:00+09:00",
+    "snowMinCm": 0,
+    "snowMaxCm": 0,
+    "snowText": "적설없음",
+    "rainMinMm": 0,
+    "rainMaxMm": 0,
+    "rainText": "강수없음",
+    "pop": 20,
+    "pty": 0,
+    "ptyText": "없음",
+    "sky": 3,
+    "tempC": 3,
+    "stale": false
+   },
+   "air": {
+    "time": "2026-12-18T16:00+09:00",
+    "pm10": 27,
+    "pm10Station": "연희",
+    "pm10Grade": 1,
     "pm25": 16,
     "pm25Station": "연희",
     "pm25Grade": 2,
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-18T15:00+09:00",
-    "tempC": 1.5,
+    "time": "2026-12-18T16:00+09:00",
+    "tempC": 1.1,
     "rain1hMm": 0,
     "humidity": 47,
-    "windMs": 2.1,
-    "windDeg": 28,
+    "windMs": 1.9,
+    "windDeg": 43,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-18T15:00+09:00",
+    "time": "2026-12-18T16:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -150,12 +150,12 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 3,
-    "tempC": 3,
+    "tempC": 2,
     "stale": false
    },
    "air": {
-    "time": "2026-12-18T15:00+09:00",
-    "pm10": 20,
+    "time": "2026-12-18T16:00+09:00",
+    "pm10": 21,
     "pm10Station": "서창",
     "pm10Grade": 1,
     "pm25": 17,
