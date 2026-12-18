@@ -46,11 +46,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-18T08:00+09:00",
+    "time": "2026-12-18T09:00+09:00",
     "pm10": 39,
     "pm10Station": "검단",
     "pm10Grade": 2,
-    "pm25": 23,
+    "pm25": 19,
     "pm25Station": "검단",
     "pm25Grade": 2,
     "stale": false
@@ -100,11 +100,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-18T08:00+09:00",
-    "pm10": 40,
+    "time": "2026-12-18T09:00+09:00",
+    "pm10": 36,
     "pm10Station": "연희",
     "pm10Grade": 2,
-    "pm25": 23,
+    "pm25": 21,
     "pm25Station": "연희",
     "pm25Grade": 2,
     "stale": false
@@ -154,22 +154,16 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-18T08:00+09:00",
-    "pm10": 28,
+    "time": "2026-12-18T09:00+09:00",
+    "pm10": 29,
     "pm10Station": "서창",
     "pm10Grade": 1,
-    "pm25": 27,
+    "pm25": 24,
     "pm25Station": "서창",
     "pm25Grade": 2,
     "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: 응답 시간 초과"
-  }
- ]
+ "errors": []
 }
