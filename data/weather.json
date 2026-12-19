@@ -169,7 +169,7 @@
   {
    "zone": "*",
    "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
   }
  ]
 }
