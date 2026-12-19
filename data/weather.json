@@ -46,14 +46,14 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-19T13:00+09:00",
-    "pm10": 20,
+    "time": "2026-12-19T14:00+09:00",
+    "pm10": 19,
     "pm10Station": "검단",
     "pm10Grade": 1,
-    "pm25": 9,
+    "pm25": 10,
     "pm25Station": "검단",
     "pm25Grade": 1,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-19T15:00+09:00",
+    "time": "2026-12-19T14:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -100,14 +100,14 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-19T13:00+09:00",
-    "pm10": 18,
+    "time": "2026-12-19T14:00+09:00",
+    "pm10": 16,
     "pm10Station": "연희",
     "pm10Grade": 1,
-    "pm25": 7,
+    "pm25": 6,
     "pm25Station": "연희",
     "pm25Grade": 1,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-19T14:00+09:00",
+    "time": "2026-12-19T15:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -154,22 +154,16 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-19T13:00+09:00",
-    "pm10": 13,
+    "time": "2026-12-19T14:00+09:00",
+    "pm10": 12,
     "pm10Station": "서창",
     "pm10Grade": 1,
     "pm25": 11,
     "pm25Station": "서창",
     "pm25Grade": 1,
-    "stale": true
+    "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "air",
-   "msg": "에어코리아: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
