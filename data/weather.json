@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-19T18:00+09:00",
-    "tempC": -0.8,
+    "time": "2026-12-19T19:00+09:00",
+    "tempC": -1.2,
     "rain1hMm": 0,
-    "humidity": 34,
-    "windMs": 1.8,
-    "windDeg": 302,
+    "humidity": 36,
+    "windMs": 2.7,
+    "windDeg": 294,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-19T18:00+09:00",
+    "time": "2026-12-19T19:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -42,15 +42,15 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": -2,
+    "tempC": -3,
     "stale": false
    },
    "air": {
-    "time": "2026-12-19T18:00+09:00",
-    "pm10": 20,
+    "time": "2026-12-19T19:00+09:00",
+    "pm10": 24,
     "pm10Station": "검단",
     "pm10Grade": 1,
-    "pm25": 10,
+    "pm25": 11,
     "pm25Station": "검단",
     "pm25Grade": 1,
     "stale": false
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-19T18:00+09:00",
-    "tempC": -0.8,
+    "time": "2026-12-19T19:00+09:00",
+    "tempC": -1.2,
     "rain1hMm": 0,
-    "humidity": 34,
-    "windMs": 1.8,
-    "windDeg": 302,
+    "humidity": 36,
+    "windMs": 2.7,
+    "windDeg": 294,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-19T18:00+09:00",
+    "time": "2026-12-19T19:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -100,11 +100,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-19T18:00+09:00",
-    "pm10": 15,
+    "time": "2026-12-19T19:00+09:00",
+    "pm10": 16,
     "pm10Station": "연희",
     "pm10Grade": 1,
-    "pm25": 8,
+    "pm25": 9,
     "pm25Station": "연희",
     "pm25Grade": 1,
     "stale": false
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-19T18:00+09:00",
-    "tempC": -0.1,
+    "time": "2026-12-19T19:00+09:00",
+    "tempC": -0.4,
     "rain1hMm": 0,
-    "humidity": 35,
-    "windMs": 2.9,
-    "windDeg": 55,
+    "humidity": 36,
+    "windMs": 2.7,
+    "windDeg": 54,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-19T18:00+09:00",
+    "time": "2026-12-19T19:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -150,15 +150,15 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": -1,
+    "tempC": -2,
     "stale": false
    },
    "air": {
-    "time": "2026-12-19T18:00+09:00",
-    "pm10": 10,
+    "time": "2026-12-19T19:00+09:00",
+    "pm10": 12,
     "pm10Station": "서창",
     "pm10Grade": 1,
-    "pm25": 7,
+    "pm25": 9,
     "pm25Station": "서창",
     "pm25Grade": 1,
     "stale": false
