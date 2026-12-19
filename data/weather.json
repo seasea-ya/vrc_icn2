@@ -21,7 +21,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-19T12:00+09:00",
+    "time": "2026-12-19T13:00+09:00",
     "sky": 3,
     "skyText": "구름많음",
     "lightning": 0,
@@ -75,7 +75,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-19T12:00+09:00",
+    "time": "2026-12-19T13:00+09:00",
     "sky": 3,
     "skyText": "구름많음",
     "lightning": 0,
@@ -129,9 +129,9 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-19T12:00+09:00",
-    "sky": 1,
-    "skyText": "맑음",
+    "time": "2026-12-19T13:00+09:00",
+    "sky": 3,
+    "skyText": "구름많음",
     "lightning": 0,
     "rainMinMm": 0,
     "rainMaxMm": 0,
