@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-20T06:00+09:00",
-    "tempC": -5.2,
+    "time": "2026-12-20T07:00+09:00",
+    "tempC": -6.4,
     "rain1hMm": 0,
-    "humidity": 53,
-    "windMs": 0.7,
-    "windDeg": 320,
+    "humidity": 60,
+    "windMs": 0.5,
+    "windDeg": 323,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-20T06:00+09:00",
+    "time": "2026-12-20T07:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-20T06:00+09:00",
-    "tempC": -5.2,
+    "time": "2026-12-20T07:00+09:00",
+    "tempC": -6.4,
     "rain1hMm": 0,
-    "humidity": 53,
-    "windMs": 0.7,
-    "windDeg": 320,
+    "humidity": 60,
+    "windMs": 0.5,
+    "windDeg": 323,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-20T06:00+09:00",
+    "time": "2026-12-20T07:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-20T06:00+09:00",
-    "tempC": -3.9,
+    "time": "2026-12-20T07:00+09:00",
+    "tempC": -4.2,
     "rain1hMm": 0,
-    "humidity": 45,
-    "windMs": 3.2,
-    "windDeg": 60,
+    "humidity": 48,
+    "windMs": 2.4,
+    "windDeg": 63,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-20T06:00+09:00",
+    "time": "2026-12-20T07:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -165,5 +165,11 @@
    }
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "zone": "*",
+   "part": "daily",
+   "msg": "대기질 예보통보: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  }
+ ]
 }
