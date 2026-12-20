@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-20T10:00+09:00",
-    "tempC": -2.6,
+    "time": "2026-12-20T11:00+09:00",
+    "tempC": -1.7,
     "rain1hMm": 0,
-    "humidity": 46,
-    "windMs": 2.4,
-    "windDeg": 42,
+    "humidity": 42,
+    "windMs": 1.9,
+    "windDeg": 313,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-20T10:00+09:00",
+    "time": "2026-12-20T12:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -42,7 +42,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": -3,
+    "tempC": 0,
     "stale": false
    },
    "air": {
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-20T10:00+09:00",
-    "tempC": -2.6,
+    "time": "2026-12-20T11:00+09:00",
+    "tempC": -1.7,
     "rain1hMm": 0,
-    "humidity": 46,
-    "windMs": 2.4,
-    "windDeg": 42,
+    "humidity": 42,
+    "windMs": 1.9,
+    "windDeg": 313,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-20T10:00+09:00",
+    "time": "2026-12-20T12:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -96,7 +96,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": -3,
+    "tempC": 0,
     "stale": false
    },
    "air": {
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-20T10:00+09:00",
-    "tempC": -3,
+    "time": "2026-12-20T11:00+09:00",
+    "tempC": -1,
     "rain1hMm": 0,
-    "humidity": 48,
-    "windMs": 2.7,
-    "windDeg": 92,
+    "humidity": 46,
+    "windMs": 1.4,
+    "windDeg": 78,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-20T10:00+09:00",
+    "time": "2026-12-20T12:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -150,7 +150,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": -3,
+    "tempC": 0,
     "stale": false
    },
    "air": {
@@ -165,11 +165,5 @@
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
