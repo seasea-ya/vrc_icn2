@@ -21,7 +21,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-21T03:00+09:00",
+    "time": "2026-12-21T04:00+09:00",
     "sky": 1,
     "skyText": "맑음",
     "lightning": 0,
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-21T03:00+09:00",
+    "time": "2026-12-21T04:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -46,14 +46,14 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-21T02:00+09:00",
-    "pm10": 32,
+    "time": "2026-12-21T03:00+09:00",
+    "pm10": 29,
     "pm10Station": "검단",
-    "pm10Grade": 2,
-    "pm25": 16,
+    "pm10Grade": 1,
+    "pm25": 14,
     "pm25Station": "검단",
-    "pm25Grade": 2,
-    "stale": true
+    "pm25Grade": 1,
+    "stale": false
    }
   },
   {
@@ -75,7 +75,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-21T03:00+09:00",
+    "time": "2026-12-21T04:00+09:00",
     "sky": 1,
     "skyText": "맑음",
     "lightning": 0,
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-21T03:00+09:00",
+    "time": "2026-12-21T04:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -96,18 +96,18 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 1,
-    "tempC": -4,
+    "tempC": -5,
     "stale": false
    },
    "air": {
-    "time": "2026-12-21T02:00+09:00",
+    "time": "2026-12-21T03:00+09:00",
     "pm10": 27,
     "pm10Station": "연희",
     "pm10Grade": 1,
     "pm25": 14,
     "pm25Station": "연희",
     "pm25Grade": 1,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -129,7 +129,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-21T03:00+09:00",
+    "time": "2026-12-21T04:00+09:00",
     "sky": 1,
     "skyText": "맑음",
     "lightning": 0,
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-21T03:00+09:00",
+    "time": "2026-12-21T04:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -154,22 +154,16 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-21T02:00+09:00",
-    "pm10": 19,
+    "time": "2026-12-21T03:00+09:00",
+    "pm10": 16,
     "pm10Station": "서창",
     "pm10Grade": 1,
-    "pm25": 17,
+    "pm25": 14,
     "pm25Station": "서창",
-    "pm25Grade": 2,
-    "stale": true
+    "pm25Grade": 1,
+    "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "air",
-   "msg": "에어코리아: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
