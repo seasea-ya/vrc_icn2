@@ -21,7 +21,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-21T16:00+09:00",
+    "time": "2026-12-21T17:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
@@ -75,7 +75,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-21T16:00+09:00",
+    "time": "2026-12-21T17:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
@@ -129,7 +129,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-21T16:00+09:00",
+    "time": "2026-12-21T17:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
@@ -165,5 +165,11 @@
    }
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "zone": "*",
+   "part": "daily",
+   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
+  }
+ ]
 }
