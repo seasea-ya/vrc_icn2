@@ -15,7 +15,7 @@
     "rain1hMm": 0,
     "humidity": 60,
     "windMs": 0.5,
-    "windDeg": 245,
+    "windDeg": 239,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -46,8 +46,8 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-22T16:00+09:00",
-    "pm10": 42,
+    "time": "2026-12-22T17:00+09:00",
+    "pm10": 43,
     "pm10Station": "검단",
     "pm10Grade": 2,
     "pm25": 24,
@@ -69,7 +69,7 @@
     "rain1hMm": 0,
     "humidity": 60,
     "windMs": 0.5,
-    "windDeg": 245,
+    "windDeg": 239,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -100,11 +100,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-22T16:00+09:00",
+    "time": "2026-12-22T17:00+09:00",
     "pm10": 35,
     "pm10Station": "원당",
     "pm10Grade": 2,
-    "pm25": 28,
+    "pm25": 26,
     "pm25Station": "원당",
     "pm25Grade": 2,
     "stale": false
@@ -123,7 +123,7 @@
     "rain1hMm": 0,
     "humidity": 61,
     "windMs": 0.1,
-    "windDeg": 0,
+    "windDeg": 270,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -154,11 +154,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-22T16:00+09:00",
-    "pm10": 28,
+    "time": "2026-12-22T17:00+09:00",
+    "pm10": 25,
     "pm10Station": "서창",
     "pm10Grade": 1,
-    "pm25": 20,
+    "pm25": 24,
     "pm25Station": "서창",
     "pm25Grade": 2,
     "stale": false
