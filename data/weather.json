@@ -169,7 +169,7 @@
   {
    "zone": "*",
    "part": "air",
-   "msg": "에어코리아: fetch failed (ECONNRESET)"
+   "msg": "에어코리아: fetch failed (UND_ERR_SOCKET)"
   }
  ]
 }
