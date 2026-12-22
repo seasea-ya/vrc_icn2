@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-22T15:00+09:00",
-    "tempC": 7.7,
+    "time": "2026-12-22T16:00+09:00",
+    "tempC": 7,
     "rain1hMm": 0,
-    "humidity": 46,
-    "windMs": 1.1,
-    "windDeg": 270,
+    "humidity": 48,
+    "windMs": 1.2,
+    "windDeg": 252,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-22T15:00+09:00",
+    "time": "2026-12-22T16:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-22T15:00+09:00",
-    "tempC": 7.7,
+    "time": "2026-12-22T16:00+09:00",
+    "tempC": 7,
     "rain1hMm": 0,
-    "humidity": 46,
-    "windMs": 1.1,
-    "windDeg": 270,
+    "humidity": 48,
+    "windMs": 1.2,
+    "windDeg": 252,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-22T15:00+09:00",
+    "time": "2026-12-22T16:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -96,7 +96,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 3,
-    "tempC": 7,
+    "tempC": 6,
     "stale": false
    },
    "air": {
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-22T15:00+09:00",
-    "tempC": 7.6,
+    "time": "2026-12-22T16:00+09:00",
+    "tempC": 7,
     "rain1hMm": 0,
-    "humidity": 46,
-    "windMs": 1.7,
-    "windDeg": 286,
+    "humidity": 48,
+    "windMs": 1.4,
+    "windDeg": 274,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-22T15:00+09:00",
+    "time": "2026-12-22T16:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -150,7 +150,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 3,
-    "tempC": 7,
+    "tempC": 6,
     "stale": false
    },
    "air": {
