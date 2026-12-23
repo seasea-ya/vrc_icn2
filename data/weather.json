@@ -10,8 +10,8 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-24T04:00+09:00",
-    "tempC": -2,
+    "time": "2026-12-24T05:00+09:00",
+    "tempC": -2.5,
     "rain1hMm": 0,
     "humidity": 96,
     "windMs": 0.1,
@@ -31,18 +31,18 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-24T04:00+09:00",
+    "time": "2026-12-24T06:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
     "rainMinMm": 0,
     "rainMaxMm": 0,
     "rainText": "강수없음",
-    "pop": 0,
+    "pop": 30,
     "pty": 0,
     "ptyText": "없음",
-    "sky": 1,
-    "tempC": 2,
+    "sky": 4,
+    "tempC": -1,
     "stale": false
    },
    "air": {
@@ -64,8 +64,8 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-24T04:00+09:00",
-    "tempC": -2,
+    "time": "2026-12-24T05:00+09:00",
+    "tempC": -2.5,
     "rain1hMm": 0,
     "humidity": 96,
     "windMs": 0.1,
@@ -85,18 +85,18 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-24T04:00+09:00",
+    "time": "2026-12-24T06:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
     "rainMinMm": 0,
     "rainMaxMm": 0,
     "rainText": "강수없음",
-    "pop": 0,
+    "pop": 30,
     "pty": 0,
     "ptyText": "없음",
-    "sky": 1,
-    "tempC": 2,
+    "sky": 4,
+    "tempC": 0,
     "stale": false
    },
    "air": {
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-24T04:00+09:00",
-    "tempC": -0.3,
+    "time": "2026-12-24T05:00+09:00",
+    "tempC": 1.3,
     "rain1hMm": 0,
-    "humidity": 99,
-    "windMs": 0.2,
-    "windDeg": 63,
+    "humidity": 80,
+    "windMs": 0.9,
+    "windDeg": 96,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-24T04:00+09:00",
+    "time": "2026-12-24T06:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -150,7 +150,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": 3,
+    "tempC": 1,
     "stale": false
    },
    "air": {
