@@ -46,11 +46,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-23T09:00+09:00",
-    "pm10": 57,
+    "time": "2026-12-23T10:00+09:00",
+    "pm10": 61,
     "pm10Station": "검단",
     "pm10Grade": 2,
-    "pm25": 32,
+    "pm25": 33,
     "pm25Station": "검단",
     "pm25Grade": 2,
     "stale": false
@@ -100,8 +100,8 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-23T09:00+09:00",
-    "pm10": 43,
+    "time": "2026-12-23T10:00+09:00",
+    "pm10": 44,
     "pm10Station": "연희",
     "pm10Grade": 2,
     "pm25": 31,
@@ -154,22 +154,16 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-23T09:00+09:00",
-    "pm10": 38,
+    "time": "2026-12-23T10:00+09:00",
+    "pm10": 37,
     "pm10Station": "서창",
     "pm10Grade": 2,
-    "pm25": 35,
+    "pm25": 32,
     "pm25Station": "서창",
     "pm25Grade": 2,
     "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
