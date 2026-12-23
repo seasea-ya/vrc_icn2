@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-23T08:00+09:00",
-    "tempC": 4.6,
+    "time": "2026-12-23T09:00+09:00",
+    "tempC": 5.1,
     "rain1hMm": 0,
-    "humidity": 73,
-    "windMs": 1,
-    "windDeg": 112,
+    "humidity": 72,
+    "windMs": 1.2,
+    "windDeg": 135,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -46,11 +46,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-23T08:00+09:00",
-    "pm10": 53,
+    "time": "2026-12-23T09:00+09:00",
+    "pm10": 57,
     "pm10Station": "검단",
     "pm10Grade": 2,
-    "pm25": 34,
+    "pm25": 32,
     "pm25Station": "검단",
     "pm25Grade": 2,
     "stale": false
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-23T08:00+09:00",
-    "tempC": 4.6,
+    "time": "2026-12-23T09:00+09:00",
+    "tempC": 5.1,
     "rain1hMm": 0,
-    "humidity": 73,
-    "windMs": 1,
-    "windDeg": 112,
+    "humidity": 72,
+    "windMs": 1.2,
+    "windDeg": 135,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -100,11 +100,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-23T08:00+09:00",
-    "pm10": 45,
+    "time": "2026-12-23T09:00+09:00",
+    "pm10": 43,
     "pm10Station": "연희",
     "pm10Grade": 2,
-    "pm25": 32,
+    "pm25": 31,
     "pm25Station": "연희",
     "pm25Grade": 2,
     "stale": false
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-23T08:00+09:00",
-    "tempC": 2.4,
+    "time": "2026-12-23T09:00+09:00",
+    "tempC": 3.7,
     "rain1hMm": 0,
-    "humidity": 83,
-    "windMs": 0.4,
-    "windDeg": 256,
+    "humidity": 79,
+    "windMs": 1,
+    "windDeg": 264,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -154,16 +154,22 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-23T08:00+09:00",
-    "pm10": 40,
+    "time": "2026-12-23T09:00+09:00",
+    "pm10": 38,
     "pm10Station": "서창",
     "pm10Grade": 2,
-    "pm25": 38,
+    "pm25": 35,
     "pm25Station": "서창",
-    "pm25Grade": 3,
+    "pm25Grade": 2,
     "stale": false
    }
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "zone": "*",
+   "part": "daily",
+   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
+  }
+ ]
 }
