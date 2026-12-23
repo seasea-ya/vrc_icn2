@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-23T22:00+09:00",
-    "tempC": 4.5,
+    "time": "2026-12-23T23:00+09:00",
+    "tempC": 5.2,
     "rain1hMm": 0,
     "humidity": 89,
-    "windMs": 0.4,
-    "windDeg": 284,
+    "windMs": 0.9,
+    "windDeg": 294,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-23T22:00+09:00",
+    "time": "2026-12-24T00:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-23T22:00+09:00",
-    "tempC": 4.5,
+    "time": "2026-12-23T23:00+09:00",
+    "tempC": 5.2,
     "rain1hMm": 0,
     "humidity": 89,
-    "windMs": 0.4,
-    "windDeg": 284,
+    "windMs": 0.9,
+    "windDeg": 294,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-23T22:00+09:00",
+    "time": "2026-12-24T00:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-23T22:00+09:00",
-    "tempC": 6.1,
+    "time": "2026-12-23T23:00+09:00",
+    "tempC": 6.2,
     "rain1hMm": 0,
-    "humidity": 83,
-    "windMs": 0.4,
-    "windDeg": 243,
+    "humidity": 82,
+    "windMs": 0.6,
+    "windDeg": 0,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,18 +139,18 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-23T22:00+09:00",
+    "time": "2026-12-24T00:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
     "rainMinMm": 0,
     "rainMaxMm": 0,
     "rainText": "강수없음",
-    "pop": 20,
+    "pop": 0,
     "pty": 0,
     "ptyText": "없음",
-    "sky": 3,
-    "tempC": 6,
+    "sky": 1,
+    "tempC": 5,
     "stale": false
    },
    "air": {
