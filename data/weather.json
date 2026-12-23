@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-23T23:00+09:00",
-    "tempC": 5.2,
+    "time": "2026-12-24T00:00+09:00",
+    "tempC": 2.5,
     "rain1hMm": 0,
-    "humidity": 89,
-    "windMs": 0.9,
-    "windDeg": 294,
+    "humidity": 88,
+    "windMs": 0.2,
+    "windDeg": 315,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -46,11 +46,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-23T23:00+09:00",
-    "pm10": 51,
+    "time": "2026-12-23T24:00+09:00",
+    "pm10": 54,
     "pm10Station": "검단",
     "pm10Grade": 2,
-    "pm25": 33,
+    "pm25": 34,
     "pm25Station": "검단",
     "pm25Grade": 2,
     "stale": false
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-23T23:00+09:00",
-    "tempC": 5.2,
+    "time": "2026-12-24T00:00+09:00",
+    "tempC": 2.5,
     "rain1hMm": 0,
-    "humidity": 89,
-    "windMs": 0.9,
-    "windDeg": 294,
+    "humidity": 88,
+    "windMs": 0.2,
+    "windDeg": 315,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -100,7 +100,7 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-23T23:00+09:00",
+    "time": "2026-12-23T24:00+09:00",
     "pm10": 31,
     "pm10Station": "연희",
     "pm10Grade": 2,
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-23T23:00+09:00",
-    "tempC": 6.2,
+    "time": "2026-12-24T00:00+09:00",
+    "tempC": 5.4,
     "rain1hMm": 0,
-    "humidity": 82,
-    "windMs": 0.6,
-    "windDeg": 0,
+    "humidity": 83,
+    "windMs": 0.8,
+    "windDeg": 30,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -154,11 +154,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-23T23:00+09:00",
-    "pm10": 36,
+    "time": "2026-12-23T24:00+09:00",
+    "pm10": 33,
     "pm10Station": "서창",
     "pm10Grade": 2,
-    "pm25": 27,
+    "pm25": 26,
     "pm25Station": "서창",
     "pm25Grade": 2,
     "stale": false
