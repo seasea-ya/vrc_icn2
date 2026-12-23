@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-23T14:00+09:00",
-    "tempC": 9.1,
+    "time": "2026-12-23T15:00+09:00",
+    "tempC": 9,
     "rain1hMm": 0,
-    "humidity": 62,
-    "windMs": 2,
-    "windDeg": 191,
+    "humidity": 64,
+    "windMs": 2.6,
+    "windDeg": 205,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-23T14:00+09:00",
-    "tempC": 9.1,
+    "time": "2026-12-23T15:00+09:00",
+    "tempC": 9,
     "rain1hMm": 0,
-    "humidity": 62,
-    "windMs": 2,
-    "windDeg": 191,
+    "humidity": 64,
+    "windMs": 2.6,
+    "windDeg": 205,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-23T14:00+09:00",
-    "tempC": 8.2,
+    "time": "2026-12-23T15:00+09:00",
+    "tempC": 9.3,
     "rain1hMm": 0,
-    "humidity": 67,
+    "humidity": 62,
     "windMs": 1.8,
-    "windDeg": 292,
+    "windDeg": 273,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -165,11 +165,5 @@
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
