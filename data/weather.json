@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-24T09:00+09:00",
-    "tempC": -0.8,
+    "time": "2026-12-24T10:00+09:00",
+    "tempC": 1.1,
     "rain1hMm": 0,
-    "humidity": 96,
-    "windMs": 0.1,
-    "windDeg": 0,
+    "humidity": 84,
+    "windMs": 1.4,
+    "windDeg": 326,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-24T09:00+09:00",
+    "time": "2026-12-24T10:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -42,7 +42,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": 0,
+    "tempC": 1,
     "stale": false
    },
    "air": {
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-24T09:00+09:00",
-    "tempC": -0.8,
+    "time": "2026-12-24T10:00+09:00",
+    "tempC": 1.1,
     "rain1hMm": 0,
-    "humidity": 96,
-    "windMs": 0.1,
-    "windDeg": 0,
+    "humidity": 84,
+    "windMs": 1.4,
+    "windDeg": 326,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-24T09:00+09:00",
+    "time": "2026-12-24T10:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -96,7 +96,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": 0,
+    "tempC": 1,
     "stale": false
    },
    "air": {
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-24T09:00+09:00",
-    "tempC": 0,
+    "time": "2026-12-24T10:00+09:00",
+    "tempC": 3,
     "rain1hMm": 0,
-    "humidity": 93,
-    "windMs": 0.5,
-    "windDeg": 239,
+    "humidity": 75,
+    "windMs": 1.1,
+    "windDeg": 85,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-24T09:00+09:00",
+    "time": "2026-12-24T10:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -150,7 +150,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": 1,
+    "tempC": 2,
     "stale": false
    },
    "air": {
