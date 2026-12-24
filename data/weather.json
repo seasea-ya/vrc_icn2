@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-24T22:00+09:00",
-    "tempC": 2.6,
+    "time": "2026-12-24T23:00+09:00",
+    "tempC": 2.3,
     "rain1hMm": 0,
-    "humidity": 64,
-    "windMs": 1.2,
-    "windDeg": 325,
+    "humidity": 63,
+    "windMs": 0.8,
+    "windDeg": 30,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-24T22:00+09:00",
+    "time": "2026-12-25T00:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -42,7 +42,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": 2,
+    "tempC": 1,
     "stale": false
    },
    "air": {
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-24T22:00+09:00",
-    "tempC": 2.6,
+    "time": "2026-12-24T23:00+09:00",
+    "tempC": 2.3,
     "rain1hMm": 0,
-    "humidity": 64,
-    "windMs": 1.2,
-    "windDeg": 325,
+    "humidity": 63,
+    "windMs": 0.8,
+    "windDeg": 30,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-24T22:00+09:00",
+    "time": "2026-12-25T00:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-24T22:00+09:00",
-    "tempC": 3.1,
+    "time": "2026-12-24T23:00+09:00",
+    "tempC": 3.4,
     "rain1hMm": 0,
-    "humidity": 63,
-    "windMs": 0.3,
-    "windDeg": 34,
+    "humidity": 58,
+    "windMs": 1.2,
+    "windDeg": 29,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-24T22:00+09:00",
+    "time": "2026-12-25T00:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -150,7 +150,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": 3,
+    "tempC": 2,
     "stale": false
    },
    "air": {
@@ -165,11 +165,5 @@
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
