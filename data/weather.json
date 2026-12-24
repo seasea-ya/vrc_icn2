@@ -21,9 +21,9 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-24T14:00+09:00",
-    "sky": 3,
-    "skyText": "구름많음",
+    "time": "2026-12-24T15:00+09:00",
+    "sky": 1,
+    "skyText": "맑음",
     "lightning": 0,
     "rainMinMm": 0,
     "rainMaxMm": 0,
@@ -46,11 +46,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-24T13:00+09:00",
-    "pm10": 91,
+    "time": "2026-12-24T14:00+09:00",
+    "pm10": 85,
     "pm10Station": "검단",
     "pm10Grade": 3,
-    "pm25": 56,
+    "pm25": 54,
     "pm25Station": "검단",
     "pm25Grade": 3,
     "stale": false
@@ -75,9 +75,9 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-24T14:00+09:00",
-    "sky": 3,
-    "skyText": "구름많음",
+    "time": "2026-12-24T15:00+09:00",
+    "sky": 1,
+    "skyText": "맑음",
     "lightning": 0,
     "rainMinMm": 0,
     "rainMaxMm": 0,
@@ -100,11 +100,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-24T13:00+09:00",
-    "pm10": 85,
+    "time": "2026-12-24T14:00+09:00",
+    "pm10": 82,
     "pm10Station": "연희",
     "pm10Grade": 3,
-    "pm25": 65,
+    "pm25": 62,
     "pm25Station": "연희",
     "pm25Grade": 3,
     "stale": false
@@ -129,9 +129,9 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-24T14:00+09:00",
-    "sky": 3,
-    "skyText": "구름많음",
+    "time": "2026-12-24T15:00+09:00",
+    "sky": 1,
+    "skyText": "맑음",
     "lightning": 0,
     "rainMinMm": 0,
     "rainMaxMm": 0,
@@ -154,8 +154,8 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-24T13:00+09:00",
-    "pm10": 71,
+    "time": "2026-12-24T14:00+09:00",
+    "pm10": 70,
     "pm10Station": "서창",
     "pm10Grade": 2,
     "pm25": 69,
@@ -165,11 +165,5 @@
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
