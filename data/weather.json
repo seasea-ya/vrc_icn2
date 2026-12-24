@@ -46,11 +46,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-24T14:00+09:00",
-    "pm10": 85,
+    "time": "2026-12-24T15:00+09:00",
+    "pm10": 80,
     "pm10Station": "검단",
-    "pm10Grade": 3,
-    "pm25": 54,
+    "pm10Grade": 2,
+    "pm25": 51,
     "pm25Station": "검단",
     "pm25Grade": 3,
     "stale": false
@@ -100,11 +100,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-24T14:00+09:00",
-    "pm10": 82,
+    "time": "2026-12-24T15:00+09:00",
+    "pm10": 77,
     "pm10Station": "연희",
-    "pm10Grade": 3,
-    "pm25": 62,
+    "pm10Grade": 2,
+    "pm25": 58,
     "pm25Station": "연희",
     "pm25Grade": 3,
     "stale": false
@@ -154,11 +154,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-24T14:00+09:00",
-    "pm10": 70,
+    "time": "2026-12-24T15:00+09:00",
+    "pm10": 67,
     "pm10Station": "서창",
     "pm10Grade": 2,
-    "pm25": 69,
+    "pm25": 66,
     "pm25Station": "서창",
     "pm25Grade": 3,
     "stale": false
