@@ -21,7 +21,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-24T16:00+09:00",
+    "time": "2026-12-24T17:00+09:00",
     "sky": 3,
     "skyText": "구름많음",
     "lightning": 0,
@@ -46,11 +46,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-24T15:00+09:00",
-    "pm10": 80,
+    "time": "2026-12-24T16:00+09:00",
+    "pm10": 72,
     "pm10Station": "검단",
     "pm10Grade": 2,
-    "pm25": 51,
+    "pm25": 45,
     "pm25Station": "검단",
     "pm25Grade": 3,
     "stale": false
@@ -75,61 +75,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-24T16:00+09:00",
-    "sky": 1,
-    "skyText": "맑음",
-    "lightning": 0,
-    "rainMinMm": 0,
-    "rainMaxMm": 0,
-    "rainText": "강수없음",
-    "stale": false
-   },
-   "forecast": {
-    "time": "2026-12-24T16:00+09:00",
-    "snowMinCm": 0,
-    "snowMaxCm": 0,
-    "snowText": "적설없음",
-    "rainMinMm": 0,
-    "rainMaxMm": 0,
-    "rainText": "강수없음",
-    "pop": 20,
-    "pty": 0,
-    "ptyText": "없음",
-    "sky": 3,
-    "tempC": 5,
-    "stale": false
-   },
-   "air": {
-    "time": "2026-12-24T15:00+09:00",
-    "pm10": 77,
-    "pm10Station": "연희",
-    "pm10Grade": 2,
-    "pm25": 58,
-    "pm25Station": "연희",
-    "pm25Grade": 3,
-    "stale": false
-   }
-  },
-  {
-   "id": "south",
-   "name": "인천대공원~운연",
-   "lat": 37.4441,
-   "lon": 126.75622,
-   "nx": 56,
-   "ny": 124,
-   "obs": {
-    "time": "2026-12-24T16:00+09:00",
-    "tempC": 5.9,
-    "rain1hMm": 0,
-    "humidity": 51,
-    "windMs": 0.9,
-    "windDeg": 58,
-    "pty": 0,
-    "ptyText": "없음",
-    "stale": false
-   },
-   "sky": {
-    "time": "2026-12-24T16:00+09:00",
+    "time": "2026-12-24T17:00+09:00",
     "sky": 3,
     "skyText": "구름많음",
     "lightning": 0,
@@ -154,11 +100,65 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-24T15:00+09:00",
+    "time": "2026-12-24T16:00+09:00",
+    "pm10": 72,
+    "pm10Station": "연희",
+    "pm10Grade": 2,
+    "pm25": 53,
+    "pm25Station": "연희",
+    "pm25Grade": 3,
+    "stale": false
+   }
+  },
+  {
+   "id": "south",
+   "name": "인천대공원~운연",
+   "lat": 37.4441,
+   "lon": 126.75622,
+   "nx": 56,
+   "ny": 124,
+   "obs": {
+    "time": "2026-12-24T16:00+09:00",
+    "tempC": 5.9,
+    "rain1hMm": 0,
+    "humidity": 51,
+    "windMs": 0.9,
+    "windDeg": 58,
+    "pty": 0,
+    "ptyText": "없음",
+    "stale": false
+   },
+   "sky": {
+    "time": "2026-12-24T17:00+09:00",
+    "sky": 3,
+    "skyText": "구름많음",
+    "lightning": 0,
+    "rainMinMm": 0,
+    "rainMaxMm": 0,
+    "rainText": "강수없음",
+    "stale": false
+   },
+   "forecast": {
+    "time": "2026-12-24T16:00+09:00",
+    "snowMinCm": 0,
+    "snowMaxCm": 0,
+    "snowText": "적설없음",
+    "rainMinMm": 0,
+    "rainMaxMm": 0,
+    "rainText": "강수없음",
+    "pop": 20,
+    "pty": 0,
+    "ptyText": "없음",
+    "sky": 3,
+    "tempC": 5,
+    "stale": false
+   },
+   "air": {
+    "time": "2026-12-24T16:00+09:00",
     "pm10": 67,
     "pm10Station": "서창",
     "pm10Grade": 2,
-    "pm25": 66,
+    "pm25": 62,
     "pm25Station": "서창",
     "pm25Grade": 3,
     "stale": false
