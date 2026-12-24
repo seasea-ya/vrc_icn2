@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-25T03:00+09:00",
-    "tempC": 0.1,
+    "time": "2026-12-25T04:00+09:00",
+    "tempC": 0.4,
     "rain1hMm": 0,
     "humidity": 72,
-    "windMs": 0.2,
-    "windDeg": 90,
+    "windMs": 0.7,
+    "windDeg": 196,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-25T03:00+09:00",
+    "time": "2026-12-25T04:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -53,7 +53,7 @@
     "pm25": 45,
     "pm25Station": "검단",
     "pm25Grade": 3,
-    "stale": false
+    "stale": true
    }
   },
   {
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-25T03:00+09:00",
-    "tempC": 0.1,
+    "time": "2026-12-25T04:00+09:00",
+    "tempC": 0.4,
     "rain1hMm": 0,
     "humidity": 72,
-    "windMs": 0.2,
-    "windDeg": 90,
+    "windMs": 0.7,
+    "windDeg": 196,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-25T03:00+09:00",
+    "time": "2026-12-25T04:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -107,7 +107,7 @@
     "pm25": 47,
     "pm25Station": "연희",
     "pm25Grade": 3,
-    "stale": false
+    "stale": true
    }
   },
   {
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-25T03:00+09:00",
-    "tempC": 1.2,
+    "time": "2026-12-25T04:00+09:00",
+    "tempC": 1.5,
     "rain1hMm": 0,
-    "humidity": 69,
+    "humidity": 68,
     "windMs": 0.3,
-    "windDeg": 108,
+    "windDeg": 236,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-25T03:00+09:00",
+    "time": "2026-12-25T04:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -150,7 +150,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": 2,
+    "tempC": 1,
     "stale": false
    },
    "air": {
@@ -161,9 +161,15 @@
     "pm25": 53,
     "pm25Station": "서창",
     "pm25Grade": 3,
-    "stale": false
+    "stale": true
    }
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "zone": "*",
+   "part": "air",
+   "msg": "에어코리아: fetch failed (UND_ERR_SOCKET)"
+  }
+ ]
 }
