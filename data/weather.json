@@ -21,7 +21,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-24T21:00+09:00",
+    "time": "2026-12-24T22:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
@@ -46,14 +46,14 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-24T20:00+09:00",
-    "pm10": 74,
+    "time": "2026-12-24T21:00+09:00",
+    "pm10": 77,
     "pm10Station": "검단",
     "pm10Grade": 2,
-    "pm25": 47,
+    "pm25": 48,
     "pm25Station": "검단",
     "pm25Grade": 3,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -75,7 +75,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-24T21:00+09:00",
+    "time": "2026-12-24T22:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
@@ -100,14 +100,14 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-24T20:00+09:00",
-    "pm10": 67,
+    "time": "2026-12-24T21:00+09:00",
+    "pm10": 70,
     "pm10Station": "연희",
     "pm10Grade": 2,
-    "pm25": 50,
+    "pm25": 52,
     "pm25Station": "연희",
     "pm25Grade": 3,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -129,7 +129,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-24T21:00+09:00",
+    "time": "2026-12-24T22:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
@@ -154,22 +154,16 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-24T20:00+09:00",
-    "pm10": 70,
+    "time": "2026-12-24T21:00+09:00",
+    "pm10": 73,
     "pm10Station": "서창",
     "pm10Grade": 2,
-    "pm25": 66,
+    "pm25": 64,
     "pm25Station": "서창",
     "pm25Grade": 3,
-    "stale": true
+    "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "air",
-   "msg": "에어코리아: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
