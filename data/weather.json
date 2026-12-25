@@ -14,7 +14,7 @@
     "tempC": 1.4,
     "rain1hMm": 0,
     "humidity": 56,
-    "windMs": 4.9,
+    "windMs": 4.8,
     "windDeg": 279,
     "pty": 0,
     "ptyText": "없음",
@@ -46,11 +46,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-25T09:00+09:00",
-    "pm10": 49,
+    "time": "2026-12-25T10:00+09:00",
+    "pm10": 39,
     "pm10Station": "검단",
     "pm10Grade": 2,
-    "pm25": 25,
+    "pm25": 21,
     "pm25Station": "검단",
     "pm25Grade": 2,
     "stale": false
@@ -68,7 +68,7 @@
     "tempC": 1.4,
     "rain1hMm": 0,
     "humidity": 56,
-    "windMs": 4.9,
+    "windMs": 4.8,
     "windDeg": 279,
     "pty": 0,
     "ptyText": "없음",
@@ -100,11 +100,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-25T09:00+09:00",
-    "pm10": 41,
+    "time": "2026-12-25T10:00+09:00",
+    "pm10": 32,
     "pm10Station": "연희",
     "pm10Grade": 2,
-    "pm25": 25,
+    "pm25": 19,
     "pm25Station": "연희",
     "pm25Grade": 2,
     "stale": false
@@ -154,22 +154,16 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-25T09:00+09:00",
-    "pm10": 30,
+    "time": "2026-12-25T10:00+09:00",
+    "pm10": 27,
     "pm10Station": "서창",
     "pm10Grade": 1,
-    "pm25": 25,
+    "pm25": 18,
     "pm25Station": "서창",
     "pm25Grade": 2,
     "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
