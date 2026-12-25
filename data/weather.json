@@ -21,7 +21,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-25T22:00+09:00",
+    "time": "2026-12-25T23:00+09:00",
     "sky": 1,
     "skyText": "맑음",
     "lightning": 0,
@@ -46,7 +46,7 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-25T21:00+09:00",
+    "time": "2026-12-25T22:00+09:00",
     "pm10": 44,
     "pm10Station": "검단",
     "pm10Grade": 2,
@@ -75,7 +75,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-25T22:00+09:00",
+    "time": "2026-12-25T23:00+09:00",
     "sky": 1,
     "skyText": "맑음",
     "lightning": 0,
@@ -100,11 +100,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-25T21:00+09:00",
-    "pm10": 37,
+    "time": "2026-12-25T22:00+09:00",
+    "pm10": 38,
     "pm10Station": "연희",
     "pm10Grade": 2,
-    "pm25": 21,
+    "pm25": 18,
     "pm25Station": "연희",
     "pm25Grade": 2,
     "stale": false
@@ -129,7 +129,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-25T22:00+09:00",
+    "time": "2026-12-25T23:00+09:00",
     "sky": 1,
     "skyText": "맑음",
     "lightning": 0,
@@ -154,11 +154,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-25T21:00+09:00",
-    "pm10": 24,
+    "time": "2026-12-25T22:00+09:00",
+    "pm10": 28,
     "pm10Station": "서창",
     "pm10Grade": 1,
-    "pm25": 18,
+    "pm25": 21,
     "pm25Station": "서창",
     "pm25Grade": 2,
     "stale": false
