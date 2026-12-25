@@ -53,7 +53,7 @@
     "pm25": 16,
     "pm25Station": "검단",
     "pm25Grade": 2,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -107,7 +107,7 @@
     "pm25": 17,
     "pm25Station": "연희",
     "pm25Grade": 2,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -161,20 +161,9 @@
     "pm25": 20,
     "pm25Station": "서창",
     "pm25Grade": 2,
-    "stale": true
+    "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "air",
-   "msg": "에어코리아: fetch failed (UND_ERR_SOCKET)"
-  },
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
