@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-26T08:00+09:00",
-    "tempC": -11.9,
+    "time": "2026-12-26T09:00+09:00",
+    "tempC": -10.5,
     "rain1hMm": 0,
-    "humidity": 52,
-    "windMs": 2,
-    "windDeg": 276,
+    "humidity": 47,
+    "windMs": 2.4,
+    "windDeg": 279,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -46,11 +46,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-26T08:00+09:00",
-    "pm10": 17,
+    "time": "2026-12-26T09:00+09:00",
+    "pm10": 22,
     "pm10Station": "검단",
     "pm10Grade": 1,
-    "pm25": 7,
+    "pm25": 8,
     "pm25Station": "검단",
     "pm25Grade": 1,
     "stale": false
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-26T08:00+09:00",
-    "tempC": -11.9,
+    "time": "2026-12-26T09:00+09:00",
+    "tempC": -10.5,
     "rain1hMm": 0,
-    "humidity": 52,
-    "windMs": 2,
-    "windDeg": 276,
+    "humidity": 47,
+    "windMs": 2.4,
+    "windDeg": 279,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -100,11 +100,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-26T08:00+09:00",
-    "pm10": 19,
+    "time": "2026-12-26T09:00+09:00",
+    "pm10": 21,
     "pm10Station": "연희",
     "pm10Grade": 1,
-    "pm25": 7,
+    "pm25": 8,
     "pm25Station": "연희",
     "pm25Grade": 1,
     "stale": false
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-26T08:00+09:00",
-    "tempC": -11.3,
+    "time": "2026-12-26T09:00+09:00",
+    "tempC": -11,
     "rain1hMm": 0,
-    "humidity": 51,
-    "windMs": 2.2,
-    "windDeg": 54,
+    "humidity": 49,
+    "windMs": 2.1,
+    "windDeg": 59,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -154,11 +154,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-26T08:00+09:00",
+    "time": "2026-12-26T09:00+09:00",
     "pm10": 12,
     "pm10Station": "서창",
     "pm10Grade": 1,
-    "pm25": 9,
+    "pm25": 7,
     "pm25Station": "서창",
     "pm25Grade": 1,
     "stale": false
