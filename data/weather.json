@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-26T17:00+09:00",
-    "tempC": -7.6,
+    "time": "2026-12-26T18:00+09:00",
+    "tempC": -8.7,
     "rain1hMm": 0,
-    "humidity": 35,
-    "windMs": 2.3,
-    "windDeg": 292,
+    "humidity": 41,
+    "windMs": 0.8,
+    "windDeg": 306,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -53,7 +53,7 @@
     "pm25": 10,
     "pm25Station": "검단",
     "pm25Grade": 1,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-26T17:00+09:00",
-    "tempC": -7.6,
+    "time": "2026-12-26T18:00+09:00",
+    "tempC": -8.7,
     "rain1hMm": 0,
-    "humidity": 35,
-    "windMs": 2.3,
-    "windDeg": 292,
+    "humidity": 41,
+    "windMs": 0.8,
+    "windDeg": 306,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -107,7 +107,7 @@
     "pm25": 4,
     "pm25Station": "연희",
     "pm25Grade": 1,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-26T17:00+09:00",
-    "tempC": -7.1,
+    "time": "2026-12-26T18:00+09:00",
+    "tempC": -7.4,
     "rain1hMm": 0,
     "humidity": 38,
-    "windMs": 1.6,
-    "windDeg": 47,
+    "windMs": 1.8,
+    "windDeg": 74,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -161,20 +161,9 @@
     "pm25": 9,
     "pm25Station": "서창",
     "pm25Grade": 1,
-    "stale": true
+    "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "air",
-   "msg": "에어코리아: fetch failed (UND_ERR_SOCKET)"
-  },
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: 응답 시간 초과"
-  }
- ]
+ "errors": []
 }
