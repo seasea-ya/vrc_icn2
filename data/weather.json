@@ -10,28 +10,18 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-26T13:00+09:00",
-    "tempC": -7.2,
+    "time": "2026-12-26T14:00+09:00",
+    "tempC": -5.9,
     "rain1hMm": 0,
-    "humidity": 33,
-    "windMs": 3,
-    "windDeg": 283,
+    "humidity": 31,
+    "windMs": 2.2,
+    "windDeg": 299,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
    },
-   "sky": {
-    "time": "2026-12-26T14:00+09:00",
-    "sky": 1,
-    "skyText": "맑음",
-    "lightning": 0,
-    "rainMinMm": 0,
-    "rainMaxMm": 0,
-    "rainText": "강수없음",
-    "stale": false
-   },
    "forecast": {
-    "time": "2026-12-26T13:00+09:00",
+    "time": "2026-12-26T15:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -42,8 +32,18 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 1,
-    "tempC": -8,
+    "tempC": -6,
     "stale": false
+   },
+   "sky": {
+    "time": "2026-12-26T14:00+09:00",
+    "sky": 1,
+    "skyText": "맑음",
+    "lightning": 0,
+    "rainMinMm": 0,
+    "rainMaxMm": 0,
+    "rainText": "강수없음",
+    "stale": true
    },
    "air": {
     "time": "2026-12-26T13:00+09:00",
@@ -53,7 +53,7 @@
     "pm25": 9,
     "pm25Station": "검단",
     "pm25Grade": 1,
-    "stale": false
+    "stale": true
    }
   },
   {
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-26T13:00+09:00",
-    "tempC": -7.2,
+    "time": "2026-12-26T14:00+09:00",
+    "tempC": -5.9,
     "rain1hMm": 0,
-    "humidity": 33,
-    "windMs": 3,
-    "windDeg": 283,
+    "humidity": 31,
+    "windMs": 2.2,
+    "windDeg": 299,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-26T13:00+09:00",
+    "time": "2026-12-26T15:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -96,7 +96,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 1,
-    "tempC": -8,
+    "tempC": -6,
     "stale": false
    },
    "air": {
@@ -107,7 +107,7 @@
     "pm25": 4,
     "pm25Station": "연희",
     "pm25Grade": 1,
-    "stale": false
+    "stale": true
    }
   },
   {
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-26T13:00+09:00",
-    "tempC": -7.7,
+    "time": "2026-12-26T14:00+09:00",
+    "tempC": -7.2,
     "rain1hMm": 0,
-    "humidity": 35,
-    "windMs": 3.1,
-    "windDeg": 45,
+    "humidity": 36,
+    "windMs": 2.8,
+    "windDeg": 48,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-26T13:00+09:00",
+    "time": "2026-12-26T15:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -150,7 +150,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 1,
-    "tempC": -8,
+    "tempC": -6,
     "stale": false
    },
    "air": {
@@ -161,9 +161,20 @@
     "pm25": 8,
     "pm25Station": "서창",
     "pm25Grade": 1,
-    "stale": false
+    "stale": true
    }
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "zone": "*",
+   "part": "air",
+   "msg": "에어코리아: fetch failed (UND_ERR_SOCKET)"
+  },
+  {
+   "zone": "north",
+   "part": "sky",
+   "msg": "초단기예보: fetch failed (UND_ERR_SOCKET)"
+  }
+ ]
 }
