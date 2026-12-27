@@ -9,6 +9,27 @@
    "lon": 126.63515,
    "nx": 54,
    "ny": 127,
+   "obs": {
+    "time": "2026-12-28T06:00+09:00",
+    "tempC": 0.4,
+    "rain1hMm": 0,
+    "humidity": 92,
+    "windMs": 1.2,
+    "windDeg": 279,
+    "pty": 0,
+    "ptyText": "없음",
+    "stale": false
+   },
+   "sky": {
+    "time": "2026-12-28T06:00+09:00",
+    "sky": 4,
+    "skyText": "흐림",
+    "lightning": 0,
+    "rainMinMm": 0,
+    "rainMaxMm": 1,
+    "rainText": "1mm 미만",
+    "stale": false
+   },
    "forecast": {
     "time": "2026-12-28T06:00+09:00",
     "snowMinCm": 0,
@@ -24,36 +45,15 @@
     "tempC": -2,
     "stale": false
    },
-   "obs": {
-    "time": "2026-12-28T05:00+09:00",
-    "tempC": 1.7,
-    "rain1hMm": 0,
-    "humidity": 74,
-    "windMs": 2.7,
-    "windDeg": 300,
-    "pty": 0,
-    "ptyText": "없음",
-    "stale": true
-   },
-   "sky": {
-    "time": "2026-12-28T06:00+09:00",
-    "sky": 4,
-    "skyText": "흐림",
-    "lightning": 0,
-    "rainMinMm": 0,
-    "rainMaxMm": 1,
-    "rainText": "1mm 미만",
-    "stale": true
-   },
    "air": {
-    "time": "2026-12-28T05:00+09:00",
+    "time": "2026-12-28T06:00+09:00",
     "pm10": 35,
     "pm10Station": "검단",
     "pm10Grade": 2,
-    "pm25": 14,
+    "pm25": 15,
     "pm25Station": "검단",
     "pm25Grade": 1,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -63,6 +63,27 @@
    "lon": 126.67654,
    "nx": 55,
    "ny": 127,
+   "obs": {
+    "time": "2026-12-28T06:00+09:00",
+    "tempC": 0.4,
+    "rain1hMm": 0,
+    "humidity": 92,
+    "windMs": 1.2,
+    "windDeg": 279,
+    "pty": 0,
+    "ptyText": "없음",
+    "stale": false
+   },
+   "sky": {
+    "time": "2026-12-28T06:00+09:00",
+    "sky": 4,
+    "skyText": "흐림",
+    "lightning": 0,
+    "rainMinMm": 0,
+    "rainMaxMm": 1,
+    "rainText": "1mm 미만",
+    "stale": false
+   },
    "forecast": {
     "time": "2026-12-28T06:00+09:00",
     "snowMinCm": 0,
@@ -78,36 +99,15 @@
     "tempC": -1,
     "stale": false
    },
-   "obs": {
-    "time": "2026-12-28T05:00+09:00",
-    "tempC": 1.7,
-    "rain1hMm": 0,
-    "humidity": 74,
-    "windMs": 2.7,
-    "windDeg": 300,
-    "pty": 0,
-    "ptyText": "없음",
-    "stale": true
-   },
-   "sky": {
-    "time": "2026-12-28T06:00+09:00",
-    "sky": 4,
-    "skyText": "흐림",
-    "lightning": 0,
-    "rainMinMm": 0,
-    "rainMaxMm": 1,
-    "rainText": "1mm 미만",
-    "stale": true
-   },
    "air": {
-    "time": "2026-12-28T05:00+09:00",
-    "pm10": 30,
+    "time": "2026-12-28T06:00+09:00",
+    "pm10": 33,
     "pm10Station": "연희",
-    "pm10Grade": 1,
+    "pm10Grade": 2,
     "pm25": 15,
     "pm25Station": "연희",
     "pm25Grade": 1,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -117,6 +117,27 @@
    "lon": 126.75622,
    "nx": 56,
    "ny": 124,
+   "obs": {
+    "time": "2026-12-28T06:00+09:00",
+    "tempC": 0.8,
+    "rain1hMm": 0,
+    "humidity": 87,
+    "windMs": 1.9,
+    "windDeg": 357,
+    "pty": 0,
+    "ptyText": "없음",
+    "stale": false
+   },
+   "sky": {
+    "time": "2026-12-28T06:00+09:00",
+    "sky": 4,
+    "skyText": "흐림",
+    "lightning": 0,
+    "rainMinMm": 0,
+    "rainMaxMm": 1,
+    "rainText": "1mm 미만",
+    "stale": false
+   },
    "forecast": {
     "time": "2026-12-28T06:00+09:00",
     "snowMinCm": 0,
@@ -132,79 +153,17 @@
     "tempC": -1,
     "stale": false
    },
-   "obs": {
-    "time": "2026-12-28T05:00+09:00",
-    "tempC": 2,
-    "rain1hMm": 0,
-    "humidity": 61,
-    "windMs": 1.4,
-    "windDeg": 348,
-    "pty": 0,
-    "ptyText": "없음",
-    "stale": true
-   },
-   "sky": {
-    "time": "2026-12-28T06:00+09:00",
-    "sky": 4,
-    "skyText": "흐림",
-    "lightning": 0,
-    "rainMinMm": 0,
-    "rainMaxMm": 1,
-    "rainText": "1mm 미만",
-    "stale": true
-   },
    "air": {
-    "time": "2026-12-28T05:00+09:00",
-    "pm10": 25,
+    "time": "2026-12-28T06:00+09:00",
+    "pm10": 24,
     "pm10Station": "서창",
     "pm10Grade": 1,
-    "pm25": 15,
+    "pm25": 17,
     "pm25Station": "서창",
-    "pm25Grade": 1,
-    "stale": true
+    "pm25Grade": 2,
+    "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "air",
-   "msg": "에어코리아: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "zone": "north",
-   "part": "obs",
-   "msg": "초단기실황: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "zone": "north",
-   "part": "sky",
-   "msg": "초단기예보: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "zone": "middle",
-   "part": "obs",
-   "msg": "초단기실황: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "zone": "middle",
-   "part": "sky",
-   "msg": "초단기예보: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "zone": "south",
-   "part": "obs",
-   "msg": "초단기실황: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "zone": "south",
-   "part": "sky",
-   "msg": "초단기예보: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  }
- ]
+ "errors": []
 }
