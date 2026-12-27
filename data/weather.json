@@ -31,10 +31,10 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-27T16:00+09:00",
-    "snowMinCm": 0.8,
-    "snowMaxCm": 0.8,
-    "snowText": "0.8cm",
+    "time": "2026-12-27T18:00+09:00",
+    "snowMinCm": 0,
+    "snowMaxCm": 0.5,
+    "snowText": "0.5cm미만",
     "rainMinMm": 0,
     "rainMaxMm": 1,
     "rainText": "1mm 미만",
@@ -42,7 +42,7 @@
     "pty": 3,
     "ptyText": "눈",
     "sky": 4,
-    "tempC": -2,
+    "tempC": -1,
     "stale": false
    },
    "air": {
@@ -85,10 +85,10 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-27T16:00+09:00",
-    "snowMinCm": 1.1,
-    "snowMaxCm": 1.1,
-    "snowText": "1.1cm",
+    "time": "2026-12-27T18:00+09:00",
+    "snowMinCm": 0,
+    "snowMaxCm": 0.5,
+    "snowText": "0.5cm미만",
     "rainMinMm": 0,
     "rainMaxMm": 1,
     "rainText": "1mm 미만",
@@ -96,7 +96,7 @@
     "pty": 3,
     "ptyText": "눈",
     "sky": 4,
-    "tempC": -2,
+    "tempC": -1,
     "stale": false
    },
    "air": {
@@ -139,10 +139,10 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-27T16:00+09:00",
-    "snowMinCm": 0.5,
+    "time": "2026-12-27T18:00+09:00",
+    "snowMinCm": 0,
     "snowMaxCm": 0.5,
-    "snowText": "0.5cm",
+    "snowText": "0.5cm미만",
     "rainMinMm": 0,
     "rainMaxMm": 1,
     "rainText": "1mm 미만",
@@ -150,7 +150,7 @@
     "pty": 3,
     "ptyText": "눈",
     "sky": 4,
-    "tempC": -2,
+    "tempC": -1,
     "stale": false
    },
    "air": {
@@ -165,11 +165,5 @@
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
