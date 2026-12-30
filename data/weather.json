@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-30T08:00+09:00",
-    "tempC": -4,
+    "time": "2026-12-30T09:00+09:00",
+    "tempC": -1.3,
     "rain1hMm": 0,
-    "humidity": 94,
-    "windMs": 1.6,
-    "windDeg": 60,
+    "humidity": 83,
+    "windMs": 1.5,
+    "windDeg": 75,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -46,11 +46,11 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-30T08:00+09:00",
-    "pm10": 35,
+    "time": "2026-12-30T09:00+09:00",
+    "pm10": 36,
     "pm10Station": "검단",
     "pm10Grade": 2,
-    "pm25": 20,
+    "pm25": 22,
     "pm25Station": "검단",
     "pm25Grade": 2,
     "stale": false
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-30T08:00+09:00",
-    "tempC": -4,
+    "time": "2026-12-30T09:00+09:00",
+    "tempC": -1.3,
     "rain1hMm": 0,
-    "humidity": 94,
-    "windMs": 1.6,
-    "windDeg": 60,
+    "humidity": 83,
+    "windMs": 1.5,
+    "windDeg": 75,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -100,13 +100,13 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-30T08:00+09:00",
-    "pm10": 25,
+    "time": "2026-12-30T09:00+09:00",
+    "pm10": 23,
     "pm10Station": "연희",
     "pm10Grade": 1,
-    "pm25": 16,
+    "pm25": 15,
     "pm25Station": "연희",
-    "pm25Grade": 2,
+    "pm25Grade": 1,
     "stale": false
    }
   },
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-30T08:00+09:00",
-    "tempC": -6.3,
+    "time": "2026-12-30T09:00+09:00",
+    "tempC": -4.4,
     "rain1hMm": 0,
     "humidity": 95,
     "windMs": 0.1,
-    "windDeg": 90,
+    "windDeg": 270,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -154,22 +154,16 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-30T08:00+09:00",
-    "pm10": 20,
+    "time": "2026-12-30T09:00+09:00",
+    "pm10": 21,
     "pm10Station": "서창",
     "pm10Grade": 1,
-    "pm25": 20,
+    "pm25": 22,
     "pm25Station": "서창",
     "pm25Grade": 2,
     "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
