@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2027-01-01T04:00+09:00",
+    "time": "2027-01-01T05:00+09:00",
     "tempC": -10.4,
     "rain1hMm": 0,
     "humidity": 48,
-    "windMs": 3.6,
-    "windDeg": 304,
+    "windMs": 3.4,
+    "windDeg": 292,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2027-01-01T04:00+09:00",
+    "time": "2027-01-01T06:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -42,15 +42,15 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 1,
-    "tempC": -11,
+    "tempC": -12,
     "stale": false
    },
    "air": {
-    "time": "2027-01-01T04:00+09:00",
-    "pm10": 56,
+    "time": "2027-01-01T05:00+09:00",
+    "pm10": 65,
     "pm10Station": "검단",
     "pm10Grade": 2,
-    "pm25": 8,
+    "pm25": 7,
     "pm25Station": "검단",
     "pm25Grade": 1,
     "stale": false
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2027-01-01T04:00+09:00",
+    "time": "2027-01-01T05:00+09:00",
     "tempC": -10.4,
     "rain1hMm": 0,
     "humidity": 48,
-    "windMs": 3.6,
-    "windDeg": 304,
+    "windMs": 3.4,
+    "windDeg": 292,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,61 @@
     "stale": false
    },
    "forecast": {
-    "time": "2027-01-01T04:00+09:00",
+    "time": "2027-01-01T06:00+09:00",
+    "snowMinCm": 0,
+    "snowMaxCm": 0,
+    "snowText": "적설없음",
+    "rainMinMm": 0,
+    "rainMaxMm": 0,
+    "rainText": "강수없음",
+    "pop": 0,
+    "pty": 0,
+    "ptyText": "없음",
+    "sky": 1,
+    "tempC": -12,
+    "stale": false
+   },
+   "air": {
+    "time": "2027-01-01T05:00+09:00",
+    "pm10": 57,
+    "pm10Station": "연희",
+    "pm10Grade": 2,
+    "pm25": 4,
+    "pm25Station": "연희",
+    "pm25Grade": 1,
+    "stale": false
+   }
+  },
+  {
+   "id": "south",
+   "name": "인천대공원~운연",
+   "lat": 37.4441,
+   "lon": 126.75622,
+   "nx": 56,
+   "ny": 124,
+   "obs": {
+    "time": "2027-01-01T05:00+09:00",
+    "tempC": -10.2,
+    "rain1hMm": 0,
+    "humidity": 49,
+    "windMs": 3.7,
+    "windDeg": 52,
+    "pty": 0,
+    "ptyText": "없음",
+    "stale": false
+   },
+   "sky": {
+    "time": "2027-01-01T05:00+09:00",
+    "sky": 1,
+    "skyText": "맑음",
+    "lightning": 0,
+    "rainMinMm": 0,
+    "rainMaxMm": 0,
+    "rainText": "강수없음",
+    "stale": false
+   },
+   "forecast": {
+    "time": "2027-01-01T06:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -100,65 +154,11 @@
     "stale": false
    },
    "air": {
-    "time": "2027-01-01T04:00+09:00",
-    "pm10": 46,
-    "pm10Station": "연희",
-    "pm10Grade": 2,
-    "pm25": 3,
-    "pm25Station": "연희",
-    "pm25Grade": 1,
-    "stale": false
-   }
-  },
-  {
-   "id": "south",
-   "name": "인천대공원~운연",
-   "lat": 37.4441,
-   "lon": 126.75622,
-   "nx": 56,
-   "ny": 124,
-   "obs": {
-    "time": "2027-01-01T04:00+09:00",
-    "tempC": -10,
-    "rain1hMm": 0,
-    "humidity": 49,
-    "windMs": 3.5,
-    "windDeg": 35,
-    "pty": 0,
-    "ptyText": "없음",
-    "stale": false
-   },
-   "sky": {
     "time": "2027-01-01T05:00+09:00",
-    "sky": 1,
-    "skyText": "맑음",
-    "lightning": 0,
-    "rainMinMm": 0,
-    "rainMaxMm": 0,
-    "rainText": "강수없음",
-    "stale": false
-   },
-   "forecast": {
-    "time": "2027-01-01T04:00+09:00",
-    "snowMinCm": 0,
-    "snowMaxCm": 0,
-    "snowText": "적설없음",
-    "rainMinMm": 0,
-    "rainMaxMm": 0,
-    "rainText": "강수없음",
-    "pop": 0,
-    "pty": 0,
-    "ptyText": "없음",
-    "sky": 1,
-    "tempC": -10,
-    "stale": false
-   },
-   "air": {
-    "time": "2027-01-01T04:00+09:00",
-    "pm10": 35,
+    "pm10": 38,
     "pm10Station": "서창",
     "pm10Grade": 2,
-    "pm25": 7,
+    "pm25": 5,
     "pm25Station": "서창",
     "pm25Grade": 1,
     "stale": false
