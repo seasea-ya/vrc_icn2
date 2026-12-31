@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-31T10:00+09:00",
+    "time": "2026-12-31T11:00+09:00",
     "tempC": 1.3,
     "rain1hMm": 0,
-    "humidity": 77,
-    "windMs": 1.2,
-    "windDeg": 55,
+    "humidity": 78,
+    "windMs": 1.9,
+    "windDeg": 39,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-31T10:00+09:00",
+    "time": "2026-12-31T12:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -42,7 +42,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": 1,
+    "tempC": 2,
     "stale": false
    },
    "air": {
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-31T10:00+09:00",
+    "time": "2026-12-31T11:00+09:00",
     "tempC": 1.3,
     "rain1hMm": 0,
-    "humidity": 77,
-    "windMs": 1.2,
-    "windDeg": 55,
+    "humidity": 78,
+    "windMs": 1.9,
+    "windDeg": 39,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-31T10:00+09:00",
+    "time": "2026-12-31T12:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -96,7 +96,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 4,
-    "tempC": 1,
+    "tempC": 2,
     "stale": false
    },
    "air": {
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-31T10:00+09:00",
-    "tempC": 1.3,
+    "time": "2026-12-31T11:00+09:00",
+    "tempC": 2.2,
     "rain1hMm": 0,
-    "humidity": 85,
-    "windMs": 0.1,
-    "windDeg": 270,
+    "humidity": 77,
+    "windMs": 1.3,
+    "windDeg": 32,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-31T10:00+09:00",
+    "time": "2026-12-31T12:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -165,11 +165,5 @@
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
