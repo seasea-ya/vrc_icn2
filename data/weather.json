@@ -21,13 +21,13 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-31T13:00+09:00",
+    "time": "2026-12-31T14:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
-    "rainMinMm": 0,
+    "rainMinMm": 1,
     "rainMaxMm": 1,
-    "rainText": "1mm 미만",
+    "rainText": "1.0mm",
     "stale": false
    },
    "forecast": {
@@ -75,13 +75,13 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-31T13:00+09:00",
+    "time": "2026-12-31T14:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
-    "rainMinMm": 0,
-    "rainMaxMm": 1,
-    "rainText": "1mm 미만",
+    "rainMinMm": 2,
+    "rainMaxMm": 2,
+    "rainText": "2.0mm",
     "stale": false
    },
    "forecast": {
@@ -129,13 +129,13 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-31T13:00+09:00",
+    "time": "2026-12-31T14:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
-    "rainMinMm": 0,
-    "rainMaxMm": 0,
-    "rainText": "강수없음",
+    "rainMinMm": 2,
+    "rainMaxMm": 2,
+    "rainText": "2.0mm",
     "stale": false
    },
    "forecast": {
@@ -165,5 +165,11 @@
    }
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "zone": "*",
+   "part": "daily",
+   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
+  }
+ ]
 }
