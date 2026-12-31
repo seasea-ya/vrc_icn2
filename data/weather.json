@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2027-01-01T03:00+09:00",
-    "tempC": -10.1,
+    "time": "2027-01-01T04:00+09:00",
+    "tempC": -10.4,
     "rain1hMm": 0,
-    "humidity": 49,
-    "windMs": 3.8,
-    "windDeg": 307,
+    "humidity": 48,
+    "windMs": 3.6,
+    "windDeg": 304,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,7 +31,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2027-01-01T03:00+09:00",
+    "time": "2027-01-01T04:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2027-01-01T03:00+09:00",
-    "tempC": -10.1,
+    "time": "2027-01-01T04:00+09:00",
+    "tempC": -10.4,
     "rain1hMm": 0,
-    "humidity": 49,
-    "windMs": 3.8,
-    "windDeg": 307,
+    "humidity": 48,
+    "windMs": 3.6,
+    "windDeg": 304,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,7 +85,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2027-01-01T03:00+09:00",
+    "time": "2027-01-01T04:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -118,11 +118,11 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2027-01-01T03:00+09:00",
-    "tempC": -9.8,
+    "time": "2027-01-01T04:00+09:00",
+    "tempC": -10,
     "rain1hMm": 0,
-    "humidity": 50,
-    "windMs": 3.1,
+    "humidity": 49,
+    "windMs": 3.5,
     "windDeg": 35,
     "pty": 0,
     "ptyText": "없음",
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2027-01-01T03:00+09:00",
+    "time": "2027-01-01T04:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
