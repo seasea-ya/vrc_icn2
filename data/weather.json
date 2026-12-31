@@ -20,6 +20,16 @@
     "ptyText": "없음",
     "stale": false
    },
+   "sky": {
+    "time": "2027-01-01T03:00+09:00",
+    "sky": 1,
+    "skyText": "맑음",
+    "lightning": 0,
+    "rainMinMm": 0,
+    "rainMaxMm": 0,
+    "rainText": "강수없음",
+    "stale": false
+   },
    "forecast": {
     "time": "2027-01-01T03:00+09:00",
     "snowMinCm": 0,
@@ -44,16 +54,6 @@
     "pm25Station": "검단",
     "pm25Grade": 1,
     "stale": false
-   },
-   "sky": {
-    "time": "2027-01-01T03:00+09:00",
-    "sky": 1,
-    "skyText": "맑음",
-    "lightning": 0,
-    "rainMinMm": 0,
-    "rainMaxMm": 0,
-    "rainText": "강수없음",
-    "stale": true
    }
   },
   {
@@ -165,11 +165,5 @@
    }
   }
  ],
- "errors": [
-  {
-   "zone": "north",
-   "part": "sky",
-   "msg": "초단기예보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
