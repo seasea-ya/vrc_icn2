@@ -46,14 +46,14 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-31T18:00+09:00",
-    "pm10": 62,
+    "time": "2026-12-31T19:00+09:00",
+    "pm10": 49,
     "pm10Station": "검단",
     "pm10Grade": 2,
-    "pm25": 36,
+    "pm25": 26,
     "pm25Station": "검단",
-    "pm25Grade": 3,
-    "stale": true
+    "pm25Grade": 2,
+    "stale": false
    }
   },
   {
@@ -100,14 +100,14 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-31T18:00+09:00",
-    "pm10": 53,
+    "time": "2026-12-31T19:00+09:00",
+    "pm10": 39,
     "pm10Station": "연희",
     "pm10Grade": 2,
-    "pm25": 41,
+    "pm25": 24,
     "pm25Station": "연희",
-    "pm25Grade": 3,
-    "stale": true
+    "pm25Grade": 2,
+    "stale": false
    }
   },
   {
@@ -154,22 +154,16 @@
     "stale": false
    },
    "air": {
-    "time": "2026-12-31T18:00+09:00",
-    "pm10": 46,
+    "time": "2026-12-31T19:00+09:00",
+    "pm10": 37,
     "pm10Station": "서창",
     "pm10Grade": 2,
-    "pm25": 42,
+    "pm25": 31,
     "pm25Station": "서창",
-    "pm25Grade": 3,
-    "stale": true
+    "pm25Grade": 2,
+    "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "air",
-   "msg": "에어코리아: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  }
- ]
+ "errors": []
 }
