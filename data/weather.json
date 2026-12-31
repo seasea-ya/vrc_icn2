@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2026-12-31T19:00+09:00",
-    "tempC": -1.6,
+    "time": "2026-12-31T20:00+09:00",
+    "tempC": -3.3,
     "rain1hMm": 0,
-    "humidity": 73,
+    "humidity": 61,
     "windMs": 3.1,
-    "windDeg": 281,
+    "windDeg": 270,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -31,18 +31,18 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-31T19:00+09:00",
+    "time": "2026-12-31T21:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
     "rainMinMm": 0,
     "rainMaxMm": 0,
     "rainText": "강수없음",
-    "pop": 30,
+    "pop": 20,
     "pty": 0,
     "ptyText": "없음",
-    "sky": 4,
-    "tempC": -3,
+    "sky": 3,
+    "tempC": -5,
     "stale": false
    },
    "air": {
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2026-12-31T19:00+09:00",
-    "tempC": -1.6,
+    "time": "2026-12-31T20:00+09:00",
+    "tempC": -3.3,
     "rain1hMm": 0,
-    "humidity": 73,
+    "humidity": 61,
     "windMs": 3.1,
-    "windDeg": 281,
+    "windDeg": 270,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -85,18 +85,18 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-31T19:00+09:00",
+    "time": "2026-12-31T21:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
     "rainMinMm": 0,
     "rainMaxMm": 0,
     "rainText": "강수없음",
-    "pop": 30,
+    "pop": 20,
     "pty": 0,
     "ptyText": "없음",
-    "sky": 4,
-    "tempC": -3,
+    "sky": 3,
+    "tempC": -5,
     "stale": false
    },
    "air": {
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2026-12-31T19:00+09:00",
-    "tempC": -1.5,
+    "time": "2026-12-31T20:00+09:00",
+    "tempC": -2.6,
     "rain1hMm": 0,
-    "humidity": 79,
-    "windMs": 3.3,
-    "windDeg": 2,
+    "humidity": 68,
+    "windMs": 2.3,
+    "windDeg": 34,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,18 +139,18 @@
     "stale": false
    },
    "forecast": {
-    "time": "2026-12-31T19:00+09:00",
+    "time": "2026-12-31T21:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
     "rainMinMm": 0,
     "rainMaxMm": 0,
     "rainText": "강수없음",
-    "pop": 30,
+    "pop": 20,
     "pty": 0,
     "ptyText": "없음",
-    "sky": 4,
-    "tempC": -2,
+    "sky": 3,
+    "tempC": -4,
     "stale": false
    },
    "air": {
@@ -165,11 +165,5 @@
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
