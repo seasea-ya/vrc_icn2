@@ -21,7 +21,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2027-01-01T00:00+09:00",
+    "time": "2027-01-01T01:00+09:00",
     "sky": 1,
     "skyText": "맑음",
     "lightning": 0,
@@ -75,7 +75,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2027-01-01T00:00+09:00",
+    "time": "2027-01-01T01:00+09:00",
     "sky": 1,
     "skyText": "맑음",
     "lightning": 0,
@@ -122,14 +122,14 @@
     "tempC": -7.3,
     "rain1hMm": 0,
     "humidity": 51,
-    "windMs": 4.1,
+    "windMs": 4.2,
     "windDeg": 53,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
    },
    "sky": {
-    "time": "2027-01-01T00:00+09:00",
+    "time": "2027-01-01T01:00+09:00",
     "sky": 1,
     "skyText": "맑음",
     "lightning": 0,
