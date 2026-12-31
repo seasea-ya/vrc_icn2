@@ -9,8 +9,19 @@
    "lon": 126.63515,
    "nx": 54,
    "ny": 127,
-   "sky": {
+   "obs": {
     "time": "2027-01-01T06:00+09:00",
+    "tempC": -10.7,
+    "rain1hMm": 0,
+    "humidity": 49,
+    "windMs": 3.1,
+    "windDeg": 294,
+    "pty": 0,
+    "ptyText": "없음",
+    "stale": false
+   },
+   "sky": {
+    "time": "2027-01-01T07:00+09:00",
     "sky": 1,
     "skyText": "맑음",
     "lightning": 0,
@@ -34,26 +45,15 @@
     "tempC": -12,
     "stale": false
    },
-   "obs": {
-    "time": "2027-01-01T05:00+09:00",
-    "tempC": -10.4,
-    "rain1hMm": 0,
-    "humidity": 48,
-    "windMs": 3.4,
-    "windDeg": 292,
-    "pty": 0,
-    "ptyText": "없음",
-    "stale": true
-   },
    "air": {
-    "time": "2027-01-01T05:00+09:00",
-    "pm10": 65,
+    "time": "2027-01-01T06:00+09:00",
+    "pm10": 62,
     "pm10Station": "검단",
     "pm10Grade": 2,
-    "pm25": 7,
+    "pm25": 9,
     "pm25Station": "검단",
     "pm25Grade": 1,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -63,8 +63,19 @@
    "lon": 126.67654,
    "nx": 55,
    "ny": 127,
-   "sky": {
+   "obs": {
     "time": "2027-01-01T06:00+09:00",
+    "tempC": -10.7,
+    "rain1hMm": 0,
+    "humidity": 49,
+    "windMs": 3.1,
+    "windDeg": 294,
+    "pty": 0,
+    "ptyText": "없음",
+    "stale": false
+   },
+   "sky": {
+    "time": "2027-01-01T07:00+09:00",
     "sky": 1,
     "skyText": "맑음",
     "lightning": 0,
@@ -88,26 +99,15 @@
     "tempC": -12,
     "stale": false
    },
-   "obs": {
-    "time": "2027-01-01T05:00+09:00",
-    "tempC": -10.4,
-    "rain1hMm": 0,
-    "humidity": 48,
-    "windMs": 3.4,
-    "windDeg": 292,
-    "pty": 0,
-    "ptyText": "없음",
-    "stale": true
-   },
    "air": {
-    "time": "2027-01-01T05:00+09:00",
-    "pm10": 57,
+    "time": "2027-01-01T06:00+09:00",
+    "pm10": 60,
     "pm10Station": "연희",
     "pm10Grade": 2,
-    "pm25": 4,
+    "pm25": 7,
     "pm25Station": "연희",
     "pm25Grade": 1,
-    "stale": true
+    "stale": false
    }
   },
   {
@@ -117,8 +117,19 @@
    "lon": 126.75622,
    "nx": 56,
    "ny": 124,
-   "sky": {
+   "obs": {
     "time": "2027-01-01T06:00+09:00",
+    "tempC": -10.3,
+    "rain1hMm": 0,
+    "humidity": 50,
+    "windMs": 3,
+    "windDeg": 44,
+    "pty": 0,
+    "ptyText": "없음",
+    "stale": false
+   },
+   "sky": {
+    "time": "2027-01-01T07:00+09:00",
     "sky": 1,
     "skyText": "맑음",
     "lightning": 0,
@@ -142,54 +153,17 @@
     "tempC": -11,
     "stale": false
    },
-   "obs": {
-    "time": "2027-01-01T05:00+09:00",
-    "tempC": -10.2,
-    "rain1hMm": 0,
-    "humidity": 49,
-    "windMs": 3.7,
-    "windDeg": 52,
-    "pty": 0,
-    "ptyText": "없음",
-    "stale": true
-   },
    "air": {
-    "time": "2027-01-01T05:00+09:00",
-    "pm10": 38,
+    "time": "2027-01-01T06:00+09:00",
+    "pm10": 43,
     "pm10Station": "서창",
     "pm10Grade": 2,
-    "pm25": 5,
+    "pm25": 7,
     "pm25Station": "서창",
     "pm25Grade": 1,
-    "stale": true
+    "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "air",
-   "msg": "에어코리아: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "zone": "north",
-   "part": "obs",
-   "msg": "초단기실황: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "zone": "middle",
-   "part": "obs",
-   "msg": "초단기실황: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "zone": "south",
-   "part": "obs",
-   "msg": "초단기실황: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  }
- ]
+ "errors": []
 }
