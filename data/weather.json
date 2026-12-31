@@ -21,7 +21,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-31T14:00+09:00",
+    "time": "2026-12-31T15:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
@@ -75,13 +75,13 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-31T14:00+09:00",
+    "time": "2026-12-31T15:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
-    "rainMinMm": 2,
-    "rainMaxMm": 2,
-    "rainText": "2.0mm",
+    "rainMinMm": 1,
+    "rainMaxMm": 1,
+    "rainText": "1.0mm",
     "stale": false
    },
    "forecast": {
@@ -129,13 +129,13 @@
     "stale": false
    },
    "sky": {
-    "time": "2026-12-31T14:00+09:00",
+    "time": "2026-12-31T15:00+09:00",
     "sky": 4,
     "skyText": "흐림",
     "lightning": 0,
-    "rainMinMm": 2,
-    "rainMaxMm": 2,
-    "rainText": "2.0mm",
+    "rainMinMm": 3,
+    "rainMaxMm": 3,
+    "rainText": "3.0mm",
     "stale": false
    },
    "forecast": {
