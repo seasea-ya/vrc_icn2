@@ -46,11 +46,11 @@
     "stale": false
    },
    "air": {
-    "time": "2027-01-02T03:00+09:00",
-    "pm10": 20,
+    "time": "2027-01-02T04:00+09:00",
+    "pm10": 21,
     "pm10Station": "검단",
     "pm10Grade": 1,
-    "pm25": 10,
+    "pm25": 9,
     "pm25Station": "검단",
     "pm25Grade": 1,
     "stale": false
@@ -165,11 +165,5 @@
    }
   }
  ],
- "errors": [
-  {
-   "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
