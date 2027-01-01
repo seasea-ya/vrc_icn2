@@ -21,7 +21,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2027-01-02T00:00+09:00",
+    "time": "2027-01-02T01:00+09:00",
     "sky": 3,
     "skyText": "구름많음",
     "lightning": 0,
@@ -46,11 +46,11 @@
     "stale": false
    },
    "air": {
-    "time": "2027-01-01T23:00+09:00",
-    "pm10": 24,
+    "time": "2027-01-01T24:00+09:00",
+    "pm10": 20,
     "pm10Station": "검단",
     "pm10Grade": 1,
-    "pm25": 8,
+    "pm25": 10,
     "pm25Station": "검단",
     "pm25Grade": 1,
     "stale": false
@@ -75,7 +75,7 @@
     "stale": false
    },
    "sky": {
-    "time": "2027-01-02T00:00+09:00",
+    "time": "2027-01-02T01:00+09:00",
     "sky": 3,
     "skyText": "구름많음",
     "lightning": 0,
@@ -100,11 +100,11 @@
     "stale": false
    },
    "air": {
-    "time": "2027-01-01T23:00+09:00",
-    "pm10": 15,
+    "time": "2027-01-01T24:00+09:00",
+    "pm10": 14,
     "pm10Station": "연희",
     "pm10Grade": 1,
-    "pm25": 3,
+    "pm25": 5,
     "pm25Station": "연희",
     "pm25Grade": 1,
     "stale": false
@@ -129,9 +129,9 @@
     "stale": false
    },
    "sky": {
-    "time": "2027-01-02T00:00+09:00",
-    "sky": 1,
-    "skyText": "맑음",
+    "time": "2027-01-02T01:00+09:00",
+    "sky": 4,
+    "skyText": "흐림",
     "lightning": 0,
     "rainMinMm": 0,
     "rainMaxMm": 0,
@@ -154,11 +154,11 @@
     "stale": false
    },
    "air": {
-    "time": "2027-01-01T23:00+09:00",
-    "pm10": 17,
+    "time": "2027-01-01T24:00+09:00",
+    "pm10": 15,
     "pm10Station": "서창",
     "pm10Grade": 1,
-    "pm25": 10,
+    "pm25": 11,
     "pm25Station": "서창",
     "pm25Grade": 1,
     "stale": false
