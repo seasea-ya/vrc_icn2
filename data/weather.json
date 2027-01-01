@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2027-01-01T08:00+09:00",
-    "tempC": -11.2,
+    "time": "2027-01-01T09:00+09:00",
+    "tempC": -10.2,
     "rain1hMm": 0,
-    "humidity": 50,
-    "windMs": 2.3,
-    "windDeg": 298,
+    "humidity": 49,
+    "windMs": 3.1,
+    "windDeg": 302,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -53,7 +53,7 @@
     "pm25": 7,
     "pm25Station": "검단",
     "pm25Grade": 1,
-    "stale": false
+    "stale": true
    }
   },
   {
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2027-01-01T08:00+09:00",
-    "tempC": -11.2,
+    "time": "2027-01-01T09:00+09:00",
+    "tempC": -10.2,
     "rain1hMm": 0,
-    "humidity": 50,
-    "windMs": 2.3,
-    "windDeg": 298,
+    "humidity": 49,
+    "windMs": 3.1,
+    "windDeg": 302,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -107,7 +107,7 @@
     "pm25": 8,
     "pm25Station": "연희",
     "pm25Grade": 1,
-    "stale": false
+    "stale": true
    }
   },
   {
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2027-01-01T08:00+09:00",
-    "tempC": -10.7,
+    "time": "2027-01-01T09:00+09:00",
+    "tempC": -10.5,
     "rain1hMm": 0,
     "humidity": 52,
-    "windMs": 2.9,
-    "windDeg": 42,
+    "windMs": 3.3,
+    "windDeg": 35,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -161,15 +161,15 @@
     "pm25": 6,
     "pm25Station": "서창",
     "pm25Grade": 1,
-    "stale": false
+    "stale": true
    }
   }
  ],
  "errors": [
   {
    "zone": "*",
-   "part": "daily",
-   "msg": "대기질 예보통보: fetch failed (UND_ERR_SOCKET)"
+   "part": "air",
+   "msg": "에어코리아: fetch failed (UND_ERR_SOCKET)"
   }
  ]
 }
