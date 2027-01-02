@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2027-01-02T16:00+09:00",
-    "tempC": -4,
+    "time": "2027-01-02T17:00+09:00",
+    "tempC": -4.9,
     "rain1hMm": 0,
-    "humidity": 38,
-    "windMs": 3.4,
-    "windDeg": 288,
+    "humidity": 45,
+    "windMs": 2.3,
+    "windDeg": 285,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -28,21 +28,6 @@
     "rainMinMm": 0,
     "rainMaxMm": 0,
     "rainText": "강수없음",
-    "stale": false
-   },
-   "forecast": {
-    "time": "2027-01-02T16:00+09:00",
-    "snowMinCm": 0,
-    "snowMaxCm": 0,
-    "snowText": "적설없음",
-    "rainMinMm": 0,
-    "rainMaxMm": 0,
-    "rainText": "강수없음",
-    "pop": 0,
-    "pty": 0,
-    "ptyText": "없음",
-    "sky": 1,
-    "tempC": -4,
     "stale": false
    },
    "air": {
@@ -54,35 +39,6 @@
     "pm25Station": "검단",
     "pm25Grade": 1,
     "stale": false
-   }
-  },
-  {
-   "id": "middle",
-   "name": "검암~검바위",
-   "lat": 37.565,
-   "lon": 126.67654,
-   "nx": 55,
-   "ny": 127,
-   "obs": {
-    "time": "2027-01-02T16:00+09:00",
-    "tempC": -4,
-    "rain1hMm": 0,
-    "humidity": 38,
-    "windMs": 3.4,
-    "windDeg": 288,
-    "pty": 0,
-    "ptyText": "없음",
-    "stale": false
-   },
-   "sky": {
-    "time": "2027-01-02T17:00+09:00",
-    "sky": 1,
-    "skyText": "맑음",
-    "lightning": 0,
-    "rainMinMm": 0,
-    "rainMaxMm": 0,
-    "rainText": "강수없음",
-    "stale": false
    },
    "forecast": {
     "time": "2027-01-02T16:00+09:00",
@@ -97,6 +53,35 @@
     "ptyText": "없음",
     "sky": 1,
     "tempC": -4,
+    "stale": true
+   }
+  },
+  {
+   "id": "middle",
+   "name": "검암~검바위",
+   "lat": 37.565,
+   "lon": 126.67654,
+   "nx": 55,
+   "ny": 127,
+   "obs": {
+    "time": "2027-01-02T17:00+09:00",
+    "tempC": -4.9,
+    "rain1hMm": 0,
+    "humidity": 45,
+    "windMs": 2.3,
+    "windDeg": 285,
+    "pty": 0,
+    "ptyText": "없음",
+    "stale": false
+   },
+   "sky": {
+    "time": "2027-01-02T17:00+09:00",
+    "sky": 1,
+    "skyText": "맑음",
+    "lightning": 0,
+    "rainMinMm": 0,
+    "rainMaxMm": 0,
+    "rainText": "강수없음",
     "stale": false
    },
    "air": {
@@ -108,6 +93,21 @@
     "pm25Station": "연희",
     "pm25Grade": 1,
     "stale": false
+   },
+   "forecast": {
+    "time": "2027-01-02T16:00+09:00",
+    "snowMinCm": 0,
+    "snowMaxCm": 0,
+    "snowText": "적설없음",
+    "rainMinMm": 0,
+    "rainMaxMm": 0,
+    "rainText": "강수없음",
+    "pop": 0,
+    "pty": 0,
+    "ptyText": "없음",
+    "sky": 1,
+    "tempC": -4,
+    "stale": true
    }
   },
   {
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2027-01-02T16:00+09:00",
-    "tempC": -4.6,
+    "time": "2027-01-02T17:00+09:00",
+    "tempC": -5.2,
     "rain1hMm": 0,
-    "humidity": 42,
-    "windMs": 3.2,
-    "windDeg": 30,
+    "humidity": 49,
+    "windMs": 2,
+    "windDeg": 20,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -139,7 +139,7 @@
     "stale": false
    },
    "forecast": {
-    "time": "2027-01-02T16:00+09:00",
+    "time": "2027-01-02T18:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -150,7 +150,7 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 1,
-    "tempC": -4,
+    "tempC": -5,
     "stale": false
    },
    "air": {
@@ -165,5 +165,16 @@
    }
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "zone": "north",
+   "part": "forecast",
+   "msg": "단기예보: fetch failed (UND_ERR_SOCKET)"
+  },
+  {
+   "zone": "middle",
+   "part": "forecast",
+   "msg": "단기예보: fetch failed (UND_ERR_SOCKET)"
+  }
+ ]
 }
