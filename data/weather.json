@@ -30,18 +30,8 @@
     "rainText": "강수없음",
     "stale": false
    },
-   "air": {
-    "time": "2027-01-02T16:00+09:00",
-    "pm10": 18,
-    "pm10Station": "검단",
-    "pm10Grade": 1,
-    "pm25": 9,
-    "pm25Station": "검단",
-    "pm25Grade": 1,
-    "stale": false
-   },
    "forecast": {
-    "time": "2027-01-02T16:00+09:00",
+    "time": "2027-01-02T18:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -52,8 +42,18 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 1,
-    "tempC": -4,
-    "stale": true
+    "tempC": -6,
+    "stale": false
+   },
+   "air": {
+    "time": "2027-01-02T17:00+09:00",
+    "pm10": 14,
+    "pm10Station": "검단",
+    "pm10Grade": 1,
+    "pm25": 8,
+    "pm25Station": "검단",
+    "pm25Grade": 1,
+    "stale": false
    }
   },
   {
@@ -84,18 +84,8 @@
     "rainText": "강수없음",
     "stale": false
    },
-   "air": {
-    "time": "2027-01-02T16:00+09:00",
-    "pm10": 19,
-    "pm10Station": "연희",
-    "pm10Grade": 1,
-    "pm25": 4,
-    "pm25Station": "연희",
-    "pm25Grade": 1,
-    "stale": false
-   },
    "forecast": {
-    "time": "2027-01-02T16:00+09:00",
+    "time": "2027-01-02T18:00+09:00",
     "snowMinCm": 0,
     "snowMaxCm": 0,
     "snowText": "적설없음",
@@ -106,8 +96,18 @@
     "pty": 0,
     "ptyText": "없음",
     "sky": 1,
-    "tempC": -4,
-    "stale": true
+    "tempC": -6,
+    "stale": false
+   },
+   "air": {
+    "time": "2027-01-02T17:00+09:00",
+    "pm10": 13,
+    "pm10Station": "연희",
+    "pm10Grade": 1,
+    "pm25": 4,
+    "pm25Station": "연희",
+    "pm25Grade": 1,
+    "stale": false
    }
   },
   {
@@ -154,27 +154,16 @@
     "stale": false
    },
    "air": {
-    "time": "2027-01-02T16:00+09:00",
-    "pm10": 14,
+    "time": "2027-01-02T17:00+09:00",
+    "pm10": 11,
     "pm10Station": "서창",
     "pm10Grade": 1,
-    "pm25": 8,
+    "pm25": 7,
     "pm25Station": "서창",
     "pm25Grade": 1,
     "stale": false
    }
   }
  ],
- "errors": [
-  {
-   "zone": "north",
-   "part": "forecast",
-   "msg": "단기예보: fetch failed (UND_ERR_SOCKET)"
-  },
-  {
-   "zone": "middle",
-   "part": "forecast",
-   "msg": "단기예보: fetch failed (UND_ERR_SOCKET)"
-  }
- ]
+ "errors": []
 }
