@@ -10,12 +10,12 @@
    "nx": 54,
    "ny": 127,
    "obs": {
-    "time": "2027-01-02T20:00+09:00",
-    "tempC": -8,
+    "time": "2027-01-02T21:00+09:00",
+    "tempC": -8.7,
     "rain1hMm": 0,
-    "humidity": 54,
-    "windMs": 1.9,
-    "windDeg": 291,
+    "humidity": 58,
+    "windMs": 0.9,
+    "windDeg": 288,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -28,6 +28,16 @@
     "rainMinMm": 0,
     "rainMaxMm": 0,
     "rainText": "강수없음",
+    "stale": false
+   },
+   "air": {
+    "time": "2027-01-02T20:00+09:00",
+    "pm10": 16,
+    "pm10Station": "검단",
+    "pm10Grade": 1,
+    "pm25": 6,
+    "pm25Station": "검단",
+    "pm25Grade": 1,
     "stale": false
    },
    "forecast": {
@@ -43,17 +53,7 @@
     "ptyText": "없음",
     "sky": 1,
     "tempC": -8,
-    "stale": false
-   },
-   "air": {
-    "time": "2027-01-02T20:00+09:00",
-    "pm10": 16,
-    "pm10Station": "검단",
-    "pm10Grade": 1,
-    "pm25": 6,
-    "pm25Station": "검단",
-    "pm25Grade": 1,
-    "stale": false
+    "stale": true
    }
   },
   {
@@ -64,12 +64,12 @@
    "nx": 55,
    "ny": 127,
    "obs": {
-    "time": "2027-01-02T20:00+09:00",
-    "tempC": -8,
+    "time": "2027-01-02T21:00+09:00",
+    "tempC": -8.7,
     "rain1hMm": 0,
-    "humidity": 54,
-    "windMs": 1.9,
-    "windDeg": 291,
+    "humidity": 58,
+    "windMs": 0.9,
+    "windDeg": 288,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -118,12 +118,12 @@
    "nx": 56,
    "ny": 124,
    "obs": {
-    "time": "2027-01-02T20:00+09:00",
-    "tempC": -6.8,
+    "time": "2027-01-02T21:00+09:00",
+    "tempC": -7.3,
     "rain1hMm": 0,
-    "humidity": 51,
-    "windMs": 2.5,
-    "windDeg": 37,
+    "humidity": 53,
+    "windMs": 1.7,
+    "windDeg": 59,
     "pty": 0,
     "ptyText": "없음",
     "stale": false
@@ -136,6 +136,16 @@
     "rainMinMm": 0,
     "rainMaxMm": 0,
     "rainText": "강수없음",
+    "stale": false
+   },
+   "air": {
+    "time": "2027-01-02T20:00+09:00",
+    "pm10": 6,
+    "pm10Station": "서창",
+    "pm10Grade": 1,
+    "pm25": 3,
+    "pm25Station": "서창",
+    "pm25Grade": 1,
     "stale": false
    },
    "forecast": {
@@ -151,19 +161,20 @@
     "ptyText": "없음",
     "sky": 1,
     "tempC": -7,
-    "stale": false
-   },
-   "air": {
-    "time": "2027-01-02T20:00+09:00",
-    "pm10": 6,
-    "pm10Station": "서창",
-    "pm10Grade": 1,
-    "pm25": 3,
-    "pm25Station": "서창",
-    "pm25Grade": 1,
-    "stale": false
+    "stale": true
    }
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "zone": "north",
+   "part": "forecast",
+   "msg": "단기예보: fetch failed (UND_ERR_SOCKET)"
+  },
+  {
+   "zone": "south",
+   "part": "forecast",
+   "msg": "단기예보: fetch failed (UND_ERR_SOCKET)"
+  }
+ ]
 }
